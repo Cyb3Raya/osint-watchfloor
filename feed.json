@@ -1,9 +1,17 @@
 {
- "generated": "2026-11-28T16:05:45.412130+00:00",
+ "generated": "2026-11-28T22:31:20.219452+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "desc": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial a",
+   "image": "",
+   "date": "2026-11-28T17:45:59+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -309,16 +317,6 @@
    "date": "2026-11-26T17:58:42+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-   "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-   "desc": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews a",
-   "image": "",
-   "date": "2026-11-26T17:15:27+00:00",
-   "iocs": "iocs/deebe28bb42d.txt",
-   "ioc_count": 4
-  },
-  {
    "source": "SecurityWeek",
    "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
    "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
@@ -522,6 +520,14 @@
   },
   {
    "source": "Dark Reading",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "desc": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7c4a998794182807/69cdf0ad19dc583a4e26ec0f/conference1800_sebastien_bonaime_alamy.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-11-25T14:06:06+00:00"
+  },
+  {
+   "source": "Dark Reading",
    "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
    "desc": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
@@ -571,6 +577,14 @@
    "desc": "",
    "image": "",
    "date": "2026-11-25T02:00:03+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "desc": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vuln",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64c5b91d356b8f36/695dcdfe65f0530fe8307f73/2WE59B9.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-11-24T23:30:19+00:00"
   },
   {
    "source": "Unit 42",
@@ -711,22 +725,6 @@
    "date": "2026-11-23T19:03:00+00:00",
    "iocs": "iocs/492d4a3bd9a4.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-   "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-   "desc": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt525c0b544f1eeec1/6afe238519e68185a02d38c2/GettyImages-1428094247.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-11-23T17:45:52+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-   "desc": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt068557e4f1edea18/6b0424213e73ecdcfb851a70/working-with-AI-agents-ImageFlow-shutterstock.png?width=720&quality=80&disable=upscale",
-   "date": "2026-11-23T16:17:21+00:00"
   },
   {
    "source": "SANS ISC",
