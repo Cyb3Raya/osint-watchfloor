@@ -1,9 +1,25 @@
 {
- "generated": "2026-11-29T12:12:01.518093+00:00",
+ "generated": "2026-11-29T20:41:59.393699+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "desc": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "image": "",
+   "date": "2026-11-29T15:16:42+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "desc": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 ",
+   "image": "",
+   "date": "2026-11-29T14:20:29+00:00"
+  },
   {
    "source": "SANS ISC",
    "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
@@ -323,14 +339,6 @@
    "date": "2026-11-27T00:00:00+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "desc": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-   "image": "",
-   "date": "2026-11-26T21:06:22+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
@@ -339,14 +347,6 @@
    "date": "2026-11-26T19:39:57+00:00",
    "iocs": "iocs/0b75246ced86.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-   "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-   "desc": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-   "image": "",
-   "date": "2026-11-26T17:58:42+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -1132,16 +1132,6 @@
   },
   {
    "source": "Google GTIG",
-   "title": "Shutting the Door on the XCPE Botnet",
-   "link": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
-   "desc": "Introduction Last week, Google and industry partners dismantled the XCPE backdoor which enrolled more than 1.3 million set-top boxes into a botnet. We assess with high confidence that the backdoor and botnet were intenti",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_1_XCPE_malware_overview.max-1000x1000.png",
-   "date": "2026-11-02T14:00:00+00:00",
-   "iocs": "iocs/c8647446e5ec.txt",
-   "ioc_count": 225
-  },
-  {
-   "source": "Google GTIG",
    "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
    "link": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
    "desc": "Written by: Christopher Romano, Codi Starks, Garrett Mahoney, John Wolfram, Josh Murchie, K Singh, Mathew Potaczek, Mike Lombardi, Rik Dolfing Introduction Mandiant responded to multiple incidents in 2026 in which threat",
@@ -1149,6 +1139,16 @@
    "date": "2026-11-02T14:00:00+00:00",
    "iocs": "iocs/098ee6ddbe90.txt",
    "ioc_count": 2
+  },
+  {
+   "source": "Google GTIG",
+   "title": "Shutting the Door on the XCPE Botnet",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
+   "desc": "Introduction Last week, Google and industry partners dismantled the XCPE backdoor which enrolled more than 1.3 million set-top boxes into a botnet. We assess with high confidence that the backdoor and botnet were intenti",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_1_XCPE_malware_overview.max-1000x1000.png",
+   "date": "2026-11-02T14:00:00+00:00",
+   "iocs": "iocs/c8647446e5ec.txt",
+   "ioc_count": 225
   },
   {
    "source": "Cisco Talos",
