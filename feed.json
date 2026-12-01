@@ -1,9 +1,259 @@
 {
- "generated": "2026-11-30T12:18:06.514929+00:00",
+ "generated": "2026-12-01T02:42:08.091805+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "SANS ISC",
+   "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+   "link": "https://isc.sans.edu/diary/rss/33560",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-01T02:00:02+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "desc": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some",
+   "image": "",
+   "date": "2026-11-30T23:16:29+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "desc": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1c7408624f105460/6b0deae55c0104092ad54fed/mobile_HappyEva_shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-11-30T22:09:52+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+   "desc": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on ",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/08_Cybercrime_Category_1920x900-1.jpg",
+   "date": "2026-11-30T22:00:04+00:00",
+   "iocs": "iocs/1b4505000a6f.txt",
+   "ioc_count": 28
+  },
+  {
+   "source": "RF The Record",
+   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+   "link": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+   "desc": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+   "image": "",
+   "date": "2026-11-30T21:30:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "desc": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "image": "",
+   "date": "2026-11-30T21:26:26+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+   "link": "https://therecord.media/ghana-cyberattack-financial-system",
+   "desc": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+   "image": "",
+   "date": "2026-11-30T21:15:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "The CISO's Evolving Role: From Risk to Resilience",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "desc": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfda6190451ba3b07/6b0dbf55d60f222af60686a7/leadership1800_Maskot_GettyImages.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-11-30T20:48:18+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "desc": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "image": "",
+   "date": "2026-11-30T20:18:59+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "desc": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7d5689e35f4a9126/6b0dd16bfa9b8385baebfa50/silver_key_ring-Nicolae_Popescu-GettyImages-2228662222.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-11-30T19:36:32+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+   "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+   "desc": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbc87c7aea9cee5f4/6b0dc9ab87abd8072d25fcbb/cloud_AI_-_BlackJack3D_-2204619012.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-11-30T19:15:23+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "desc": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on Se",
+   "image": "",
+   "date": "2026-11-30T18:55:41+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "desc": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post &#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-11-30T18:38:45+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "desc": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appe",
+   "image": "",
+   "date": "2026-11-30T18:27:07+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "desc": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg",
+   "date": "2026-11-30T17:53:41+00:00",
+   "iocs": "iocs/98a346af275e.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "link": "https://therecord.media/cyberattack-college-board-ai",
+   "desc": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "image": "",
+   "date": "2026-11-30T16:45:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infe",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg",
+   "date": "2026-11-30T16:38:52+00:00",
+   "iocs": "iocs/b6dcf4536bc0.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "SANS ISC",
+   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33556",
+   "desc": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotte",
+   "image": "",
+   "date": "2026-11-30T16:34:34+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "desc": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "image": "",
+   "date": "2026-11-30T16:20:14+00:00",
+   "iocs": "iocs/06e868b9b248.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "desc": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+   "date": "2026-11-30T16:02:56+00:00",
+   "iocs": "iocs/d786a04e5e92.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+   "desc": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+   "image": "",
+   "date": "2026-11-30T15:55:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "desc": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5083cbdf91113329/6b0d884f7e97577494260159/ponies-Chris_Griffiths-Getty-1455046592.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-11-30T15:48:50+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "desc": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can becom",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
+   "date": "2026-11-30T15:16:38+00:00",
+   "iocs": "iocs/6a1c25851569.txt",
+   "ioc_count": 93
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI agents can cut security corners—and you wouldn’t even notice",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "desc": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need ",
+   "image": "",
+   "date": "2026-11-30T15:01:11+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+   "link": "https://therecord.media/russia-post-cyberattack-sentencing",
+   "desc": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+   "image": "",
+   "date": "2026-11-30T15:00:00+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "Introducing Function-Level Reachability for Rust",
+   "link": "https://socket.dev/blog/rust-function-level-reachability?utm_medium=feed",
+   "desc": "Socket launches build-aware, function-level reachability for Rust, tracing execution paths through dependencies and generated code to vulnerable functions.",
+   "image": "",
+   "date": "2026-11-30T14:19:45+00:00",
+   "iocs": "iocs/a1e8f18692a3.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "desc": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+   "image": "",
+   "date": "2026-11-30T13:08:08+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "desc": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "image": "",
+   "date": "2026-11-30T12:39:54+00:00",
+   "iocs": "iocs/e523f01cbecc.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "desc": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. T",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
+   "date": "2026-11-30T12:23:02+00:00",
+   "iocs": "iocs/5ece0a54bb2e.txt",
+   "ioc_count": 2
+  },
   {
    "source": "The Hacker News",
    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
@@ -101,14 +351,6 @@
    "date": "2026-11-30T02:00:03+00:00"
   },
   {
-   "source": "SANS ISC",
-   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-   "link": "https://isc.sans.edu/diary/rss/33556",
-   "desc": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotte",
-   "image": "",
-   "date": "2026-11-29T21:02:10+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -187,7 +429,7 @@
    "title": "Preparing for the future AI cryptography break",
    "link": "https://www.aikido.dev/blog/prepare-for-ai-cryptography-break-rsa",
    "desc": "Rumors say AI could break encryption like RSA. Learn what a real break would mean and how a cryptography inventory helps you prepare. Category: News",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b09eecbbdfc85c57a6068ba_crypto%20break%20main.jpg",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b0d9ea073019e097a3e3602_crypot%20break%20physics%20main.jpg",
    "date": "2026-11-27T20:58:00+00:00"
   },
   {
@@ -197,22 +439,6 @@
    "desc": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
    "image": "",
    "date": "2026-11-27T19:26:04+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New Boston Scientific data breach exposes personal, medical info",
-   "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "desc": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-   "image": "",
-   "date": "2026-11-27T18:57:42+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-   "desc": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-   "image": "",
-   "date": "2026-11-27T17:06:13+00:00"
   },
   {
    "source": "The Hacker News",
@@ -226,59 +452,11 @@
   },
   {
    "source": "Dark Reading",
-   "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
    "desc": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterpr",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte7893676670a76d5/6aa13f3e0a3bef09c363535c/Data_security(1800)_ber1a_Alamy.png?width=720&quality=80&disable=upscale",
    "date": "2026-11-27T15:27:20+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-   "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-   "desc": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-   "image": "",
-   "date": "2026-11-27T15:09:40+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-   "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-   "desc": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and",
-   "image": "",
-   "date": "2026-11-27T15:00:10+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-   "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-   "desc": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection",
-   "image": "",
-   "date": "2026-11-27T14:22:06+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Japan’s education ministry discloses breach of government procurement system",
-   "link": "https://therecord.media/japan-education-ministry-cyberattack",
-   "desc": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
-   "image": "",
-   "date": "2026-11-27T14:15:00+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "desc": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf04ed1ecab1b2c42/66cc9d45781c434a1b20ebb3/airport1800_RoadPix_alamy.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-11-27T14:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-   "link": "https://therecord.media/sap-germany-cyberattack-github",
-   "desc": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
-   "image": "",
-   "date": "2026-11-27T13:15:00+00:00"
   },
   {
    "source": "The Hacker News",
@@ -289,14 +467,6 @@
    "date": "2026-11-27T11:49:34+00:00",
    "iocs": "iocs/c60eeeaa334b.txt",
    "ioc_count": 9
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft removes WSUS server role in Windows Server 2028",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-   "desc": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-   "image": "",
-   "date": "2026-11-27T11:18:36+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -323,16 +493,6 @@
    "desc": "Aikido external network pentests are 50% off through December 1. AI agents attack your perimeter from one domain and report only what they exploited. Category: News",
    "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b0958ac2365af644a579ec7_2026%27s_AI_security_incidents_Feature.jpg",
    "date": "2026-11-27T10:17:00+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Drupal warns of new site takeover flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-   "desc": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-   "image": "",
-   "date": "2026-11-27T10:10:15+00:00",
-   "iocs": "iocs/319bafb516c2.txt",
-   "ioc_count": 2
   },
   {
    "source": "SecurityWeek",
@@ -373,14 +533,6 @@
    "ioc_count": 4
   },
   {
-   "source": "SecurityWeek",
-   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-   "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-   "desc": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on ",
-   "image": "",
-   "date": "2026-11-27T07:36:14+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
    "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
@@ -391,104 +543,12 @@
    "ioc_count": 2
   },
   {
-   "source": "The Hacker News",
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-   "desc": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1600/cacti.png",
-   "date": "2026-11-27T05:48:20+00:00",
-   "iocs": "iocs/27f1645ed04a.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "RF The Record",
-   "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-   "link": "https://therecord.media/france-afp-hit-by-cyberattack",
-   "desc": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
-   "image": "",
-   "date": "2026-11-27T00:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "British government takes services offline following ‘cyber incident’",
-   "link": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-   "desc": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
-   "image": "",
-   "date": "2026-11-27T00:00:00+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "desc": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install o",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg",
-   "date": "2026-11-26T19:39:57+00:00",
-   "iocs": "iocs/0b75246ced86.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-   "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-   "desc": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing &#8216;Personal and Business Information&#8217; appeared ",
-   "image": "",
-   "date": "2026-11-26T17:06:55+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "desc": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity ma",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1600/gitcat.jpg",
-   "date": "2026-11-26T15:13:41+00:00",
-   "iocs": "iocs/0574110d7d17.txt",
-   "ioc_count": 7
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-   "desc": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-11-26T13:04:06+00:00",
-   "iocs": "iocs/e5ae44210f7d.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-   "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-   "desc": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to k",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOYXUiExbrrmBGGBgTjOFcDJSrLYJuITQwZY-l1mOzzkes21-mR0My9ikeCM7cI6VDXuBIE9BZPnKazemiuZf7A4w_xeeMy_IUUlNVTKX3PmW-Xt7FA9UI8JoICZDPW4ZWSspztPv_Mo4Zf7G_fXEw_phMe4uc89O38ugIlQJJKmc6VD7QN3NzU0n0SQU/s1600/push-most.jpg",
-   "date": "2026-11-26T10:57:55+00:00",
-   "iocs": "iocs/54cc21ceab24.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "desc": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer passw",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbu9vulg5_P2PLmwCbF5nNRu8UujJDFNLLCGackgRWjz4lmkQcAom8TerCouyPh1pF8sgBAiJTwO7qAQN3kLVd-_0e7czxqhyphenhyphenUQuSG6WyCJvoNsI92X7tl1ukE6h8QDLmQBUBJaKBCyTYXjaGMUeaczy-sTIjMvDHdQjphWmWyCsUyIG4Y7WD4J2FoQfgY/s1600/1password.jpg",
-   "date": "2026-11-26T10:57:25+00:00",
-   "iocs": "iocs/5e5b0d3bb248.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Dark Reading",
    "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
    "desc": "A previously undocumented Iranian threat group called &quot;Volant Manticore&quot; is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt08316e419aab95b8/6b071dfb870042f8e04904af/cyprus-tunart-GettyImages-961759390.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-11-26T08:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "UK’s long-awaited National Cyber Action Plan delayed until December",
-   "link": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-   "desc": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
-   "image": "",
-   "date": "2026-11-26T00:00:00+00:00"
   },
   {
    "source": "Socket",
@@ -681,14 +741,6 @@
    "ioc_count": 1
   },
   {
-   "source": "Dark Reading",
-   "title": "How Southeastern University Got a Handle on Its Data",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
-   "desc": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt25e178de5cb0409d/6b00d028efff7c214dcd404d/data_Pingingz_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-11-24T15:46:46+00:00"
-  },
-  {
    "source": "Unit 42",
    "title": "Recent Trends and Tactics of Agentic AI Attacks",
    "link": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
@@ -715,14 +767,6 @@
    "date": "2026-11-24T02:00:04+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "Industrial Serial Gateways Broadcast That They're Insecure",
-   "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-   "desc": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt301a7a187c53b85f/6b04a5d4187d8b84c6ba02e4/Serial_to_IP-Gri-spb-Getty.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-11-23T22:02:46+00:00"
-  },
-  {
    "source": "Socket",
    "title": "13 Malicious NuGet Packages Target .NET Developers With Fake Job Assessments",
    "link": "https://socket.dev/blog/malicious-nuget-packages-fake-job-assessments?utm_medium=feed",
@@ -731,22 +775,6 @@
    "date": "2026-11-23T21:55:22+00:00",
    "iocs": "iocs/e07bf38c1a2c.txt",
    "ioc_count": 43
-  },
-  {
-   "source": "Dark Reading",
-   "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-   "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-   "desc": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltffaa274e5fcd829e/68386b0dd0a57a8348fa8ace/Zscaler_SundryPhotography_Alamy.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-11-23T21:21:42+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "US Cyber Director Pick Signals Shift Toward Expertise",
-   "link": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
-   "desc": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a0966356bb6bbf4/6b048a6e805d232dd3e79e51/white_house-uschools-GettyImages-160196566.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-11-23T20:13:48+00:00"
   },
   {
    "source": "Aikido",
@@ -767,16 +795,6 @@
    "date": "2026-11-23T02:00:04+00:00",
    "iocs": "iocs/04ffbde2aaf0.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "SANS ISC",
-   "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-   "link": "https://isc.sans.edu/diary/rss/33530",
-   "desc": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.&#xd;",
-   "image": "",
-   "date": "2026-11-22T18:40:18+00:00",
-   "iocs": "iocs/a1fea56d8f1e.txt",
-   "ioc_count": 2
   },
   {
    "source": "Krebs on Security",
@@ -993,14 +1011,6 @@
    "date": "2026-11-16T14:00:00+00:00",
    "iocs": "iocs/afb55fb3a36e.txt",
    "ioc_count": 5
-  },
-  {
-   "source": "Socket",
-   "title": "ESLint Ends Paid Contributor Program as AI Upends Open Source Collaboration",
-   "link": "https://socket.dev/blog/eslint-ends-paid-contributor-program?utm_medium=feed",
-   "desc": "From Rust to Godot and curl, open source projects are tightening contribution rules as AI-generated code strains maintainers and changes how developers collaborate.",
-   "image": "",
-   "date": "2026-11-14T17:27:29+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -1239,16 +1249,6 @@
    "date": "2026-10-22T17:15:32+00:00"
   },
   {
-   "source": "Unit 42",
-   "title": "The Current Landscape of OAuth Attacks",
-   "link": "https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/",
-   "desc": "Unit 42 explores modern OAuth threats and actionable steps organizations can take to protect their environments. The post The Current Landscape of OAuth Attacks appeared first on Unit 42.",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2025/08/03_Resize_Myth-Busting_Overview_1920x900.jpg",
-   "date": "2026-10-22T17:00:25+00:00",
-   "iocs": "iocs/c59df92f9aff.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Krebs on Security",
    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
    "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
@@ -1294,6 +1294,16 @@
   },
   {
    "source": "Google GTIG",
+   "title": "Investigating Ephemeral Supply Chain Tampering",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/",
+   "desc": "Written by: Tyler McLellan On Nov. 30, 2026, we updated this blog to describe additional supply chain compromise activity affecting EaseUS Todo Backup that we attribute to UNC7017, based on corroborated telemetry. We als",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_1_AOMEI_Update_Mechanism.max-1000x1000.png",
+   "date": "2026-10-15T20:00:00+00:00",
+   "iocs": "iocs/59c9f7ba17b6.txt",
+   "ioc_count": 30
+  },
+  {
+   "source": "Google GTIG",
    "title": "ARMORY CASTLE Exploits BeyondTrust",
    "link": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/",
    "desc": "Written by: Jayson Frost, Bryce Greathouse, Brian Meyer, John Palmisano, Rajesh Rajeshirke, Steve Rasch, John Wolfram Introduction On October 15, BeyondTrust disclosed a vulnerability, CVE-2026-102764, impacting BeyondTr",
@@ -1317,16 +1327,6 @@
    "desc": "",
    "image": "",
    "date": "2026-10-15T13:00:00+00:00"
-  },
-  {
-   "source": "Google GTIG",
-   "title": "Investigating Ephemeral Supply Chain Tampering",
-   "link": "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/",
-   "desc": "Written by: Tyler McLellan Introduction Google Threat Intelligence Group (GTIG) and Mandiant investigated a software supply chain compromise campaign targeting the update infrastructure belonging to AOMEI Technology betw",
-   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_1_AOMEI_Update_Mechanism.max-1000x1000.png",
-   "date": "2026-10-15T11:00:00+00:00",
-   "iocs": "iocs/59c9f7ba17b6.txt",
-   "ioc_count": 30
   },
   {
    "source": "Krebs on Security",
