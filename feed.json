@@ -1,9 +1,37 @@
 {
- "generated": "2026-12-05T01:37:36.325976+00:00",
+ "generated": "2026-12-05T09:46:44.283990+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "desc": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital righ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+   "date": "2026-12-05T05:55:22+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+   "date": "2026-12-05T05:51:09+00:00",
+   "iocs": "iocs/161b9f91c0fe.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "Aikido",
+   "title": "What are transitive dependencies and how do you secure them?",
+   "link": "https://www.aikido.dev/blog/transitive-dependencies",
+   "desc": "Transitive dependencies are packages you inherit from your direct dependencies. Learn how to find them and fix the vulnerabilities attackers can reach. Category: News",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6ac7e3fbbf2c331900c15793_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-05T02:00:00+00:00",
+   "iocs": "iocs/4e4d59d75227.txt",
+   "ioc_count": 1
+  },
   {
    "source": "BleepingComputer",
    "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -13,6 +41,14 @@
    "date": "2026-12-04T21:56:42+00:00",
    "iocs": "iocs/2fe91a352c37.txt",
    "ioc_count": 2
+  },
+  {
+   "source": "Aikido",
+   "title": "Top software security tools for fintech and payments",
+   "link": "https://www.aikido.dev/blog/top-software-security-tools-for-fintech",
+   "desc": "Explore fintech software security tools covering SAST, AI pentesting, SCA, cloud security, and API security for payments and financial apps. Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abeab47646285748e45cd47_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-04T21:37:00+00:00"
   },
   {
    "source": "RF The Record",
@@ -527,22 +563,6 @@
    "date": "2026-12-03T16:04:12+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "desc": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality s",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
-   "date": "2026-12-03T14:13:09+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "desc": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into givin",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
-   "date": "2026-12-03T12:34:55+00:00"
-  },
-  {
    "source": "Cisco Talos",
    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
    "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
@@ -995,16 +1015,6 @@
    "ioc_count": 6
   },
   {
-   "source": "Aikido",
-   "title": "AI incidents of 2026: Rogue agents, stolen keys, and other familiar stories",
-   "link": "https://www.aikido.dev/blog/ai-incidents-root-causes-patterns",
-   "desc": "We reviewed 50 AI-related security incidents from 2026. Most came down to exposed secrets, over-scoped access, weak isolation and compromised vendors. Category: News",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6aff2c4619fe35173cdbea77_2026%27s_AI_security_incidents_Feature.png",
-   "date": "2026-11-19T16:04:00+00:00",
-   "iocs": "iocs/9d32a0beee76.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Google GTIG",
    "title": "ARMORY CASTLE Exploits vSphere",
    "link": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
@@ -1013,14 +1023,6 @@
    "date": "2026-11-19T14:00:00+00:00",
    "iocs": "iocs/967cc7919da4.txt",
    "ioc_count": 10
-  },
-  {
-   "source": "Aikido",
-   "title": "Aikido launches agentic pentesting for iOS apps",
-   "link": "https://www.aikido.dev/blog/aikido-launches-agentic-pentesting-for-ios-apps",
-   "desc": "Aikido now pentests iOS apps. Test your iOS and Android apps and the backend they share in one whitebox AI pentest, with AutoFix and retests. Category: Company Updates",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6afebe4b9312ec54e13e5d3f_Pentesting_iOS_apps_Feature.jpg",
-   "date": "2026-11-19T12:00:00+00:00"
   },
   {
    "source": "Cisco Talos",
