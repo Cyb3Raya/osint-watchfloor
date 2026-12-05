@@ -1,9 +1,45 @@
 {
- "generated": "2026-12-04T18:50:03.763041+00:00",
+ "generated": "2026-12-05T01:37:36.325976+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "desc": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "image": "",
+   "date": "2026-12-04T21:56:42+00:00",
+   "iocs": "iocs/2fe91a352c37.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "desc": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+   "image": "",
+   "date": "2026-12-04T21:00:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "desc": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-04T20:39:25+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "desc": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "image": "",
+   "date": "2026-12-04T19:18:19+00:00",
+   "iocs": "iocs/759baee8b3a1.txt",
+   "ioc_count": 2
+  },
   {
    "source": "BleepingComputer",
    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -123,14 +159,6 @@
    "desc": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
    "image": "",
    "date": "2026-12-04T14:13:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-   "link": "https://therecord.media/cryptography-google-chrome-security",
-   "desc": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnera",
-   "image": "",
-   "date": "2026-12-04T14:00:00+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -499,22 +527,6 @@
    "date": "2026-12-03T16:04:12+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "desc": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-   "image": "",
-   "date": "2026-12-03T15:01:11+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "desc": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-   "image": "",
-   "date": "2026-12-03T14:14:17+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
    "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
@@ -699,14 +711,6 @@
    "desc": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9abed01b4391201/6b0f31bc1c4dde58ed056596/canadacyber_ADragan_shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-01T21:33:10+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1f03b9fd05f9d1e5/6b0f20f4b1f718a405f0bd5c/honey_pot-da-kuk-GettyImages-1144653107.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-01T21:09:18+00:00"
   },
   {
    "source": "Socket",
