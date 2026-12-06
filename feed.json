@@ -1,9 +1,25 @@
 {
- "generated": "2026-12-06T08:38:20.398168+00:00",
+ "generated": "2026-12-06T17:27:53.567754+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "desc": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter",
+   "image": "",
+   "date": "2026-12-06T17:23:14+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "desc": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "image": "",
+   "date": "2026-12-06T15:13:25+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -429,16 +445,6 @@
    "ioc_count": 2
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "desc": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "image": "",
-   "date": "2026-12-04T07:37:14+00:00",
-   "iocs": "iocs/213cace9a09f.txt",
-   "ioc_count": 3
-  },
-  {
    "source": "The Hacker News",
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
@@ -473,14 +479,6 @@
    "desc": "",
    "image": "",
    "date": "2026-12-04T02:30:12+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "desc": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "image": "",
-   "date": "2026-12-04T01:08:48+00:00"
   },
   {
    "source": "Aikido",
