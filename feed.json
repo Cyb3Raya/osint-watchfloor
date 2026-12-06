@@ -1,9 +1,41 @@
 {
- "generated": "2026-12-06T17:27:53.567754+00:00",
+ "generated": "2026-12-06T23:38:33.533971+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "desc": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "image": "",
+   "date": "2026-12-06T21:27:55+00:00"
+  },
+  {
+   "source": "SANS ISC",
+   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "link": "https://isc.sans.edu/diary/rss/33578",
+   "desc": "A new major Wireshark version was released: version 5.&#xd;",
+   "image": "",
+   "date": "2026-12-06T21:21:01+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "desc": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...",
+   "image": "",
+   "date": "2026-12-06T21:01:30+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "desc": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "image": "",
+   "date": "2026-12-06T18:36:49+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -393,16 +425,6 @@
    "ioc_count": 1
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "desc": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-   "image": "",
-   "date": "2026-12-04T10:50:25+00:00",
-   "iocs": "iocs/1157dacd31f1.txt",
-   "ioc_count": 3
-  },
-  {
    "source": "SecurityWeek",
    "title": "UK Advances Targeted Ransomware Payment Ban",
    "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
@@ -411,28 +433,12 @@
    "date": "2026-12-04T10:42:06+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "desc": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with b",
-   "image": "",
-   "date": "2026-12-04T09:44:22+00:00"
-  },
-  {
    "source": "SecurityWeek",
    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
    "desc": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared",
    "image": "",
    "date": "2026-12-04T08:54:17+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "desc": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-   "image": "",
-   "date": "2026-12-04T08:38:40+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -783,14 +789,6 @@
    "desc": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
    "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/11/on_the_radar-1.jpg",
    "date": "2026-12-01T11:00:00+00:00"
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
-   "link": "https://isc.sans.edu/diary/rss/33560",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-01T02:00:02+00:00"
   },
   {
    "source": "Unit 42",
