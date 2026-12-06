@@ -1,9 +1,41 @@
 {
- "generated": "2026-12-05T18:41:08.857615+00:00",
+ "generated": "2026-12-06T00:49:36.456960+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "desc": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "image": "",
+   "date": "2026-12-05T20:33:30+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "desc": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "image": "",
+   "date": "2026-12-05T19:29:11+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "desc": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first o",
+   "image": "",
+   "date": "2026-12-05T18:48:22+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
+   "date": "2026-12-05T18:12:30+00:00"
+  },
   {
    "source": "The Hacker News",
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -137,6 +169,22 @@
    "date": "2026-12-04T19:18:19+00:00",
    "iocs": "iocs/759baee8b3a1.txt",
    "ioc_count": 2
+  },
+  {
+   "source": "Dark Reading",
+   "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "desc": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-04T18:59:17+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "desc": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-04T18:15:04+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -475,28 +523,12 @@
    "date": "2026-12-03T22:27:31+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "desc": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "image": "",
-   "date": "2026-12-03T22:14:03+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
    "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
    "desc": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-03T21:47:22+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "desc": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "image": "",
-   "date": "2026-12-03T21:39:06+00:00"
   },
   {
    "source": "Dark Reading",
@@ -535,16 +567,6 @@
    "ioc_count": 1
   },
   {
-   "source": "The Hacker News",
-   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "desc": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg",
-   "date": "2026-12-03T17:45:35+00:00",
-   "iocs": "iocs/b49b0e0e128c.txt",
-   "ioc_count": 9
-  },
-  {
    "source": "Socket",
    "title": "Introducing Socket Zero: Automated Vulnerability Remediation at Scale",
    "link": "https://socket.dev/blog/zero?utm_medium=feed",
@@ -559,14 +581,6 @@
    "desc": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on Se",
    "image": "",
    "date": "2026-12-03T16:51:28+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-   "desc": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first",
-   "image": "",
-   "date": "2026-12-03T16:04:12+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -695,14 +709,6 @@
    "date": "2026-12-02T14:46:10+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-   "desc": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d146829bb4d70c6/6b0f447313600ce4074d3dcb/south-africa-currency-security-lock-Tetiana_Chernykova-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-02T07:00:00+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
    "link": "https://isc.sans.edu/diary/rss/33566",
@@ -729,14 +735,6 @@
    "date": "2026-12-01T21:45:59+00:00",
    "iocs": "iocs/294816c65a76.txt",
    "ioc_count": 3
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Canada Spots AI Threats to Government Networks",
-   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "desc": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9abed01b4391201/6b0f31bc1c4dde58ed056596/canadacyber_ADragan_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-01T21:33:10+00:00"
   },
   {
    "source": "Socket",
