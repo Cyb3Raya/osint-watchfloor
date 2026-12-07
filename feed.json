@@ -1,9 +1,233 @@
 {
- "generated": "2026-12-07T04:38:25.194209+00:00",
+ "generated": "2026-12-07T16:20:01.784663+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "desc": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-07T15:55:18+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "desc": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how comp",
+   "image": "",
+   "date": "2026-12-07T15:00:10+00:00",
+   "iocs": "iocs/26976d8653f2.txt",
+   "ioc_count": 10
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "desc": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+   "image": "",
+   "date": "2026-12-07T14:51:42+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "link": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "desc": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+   "image": "",
+   "date": "2026-12-07T14:32:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "link": "https://therecord.media/reddit-online-safety-uk-fine",
+   "desc": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+   "image": "",
+   "date": "2026-12-07T14:30:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "desc": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared f",
+   "image": "",
+   "date": "2026-12-07T14:26:42+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "desc": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change t",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg",
+   "date": "2026-12-07T13:44:30+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "desc": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared firs",
+   "image": "",
+   "date": "2026-12-07T13:25:47+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "link": "https://therecord.media/lg-energy-cyberattack-factories",
+   "desc": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+   "image": "",
+   "date": "2026-12-07T13:00:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "desc": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CV",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png",
+   "date": "2026-12-07T12:56:26+00:00",
+   "iocs": "iocs/38986ea40c4c.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "desc": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-07T12:49:10+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "desc": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+   "image": "",
+   "date": "2026-12-07T12:21:42+00:00",
+   "iocs": "iocs/7902961a7a9a.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "desc": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-07T12:00:38+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "desc": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg",
+   "date": "2026-12-07T11:39:40+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "desc": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "image": "",
+   "date": "2026-12-07T11:18:27+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "desc": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on Secur",
+   "image": "",
+   "date": "2026-12-07T11:03:36+00:00",
+   "iocs": "iocs/d1a525b5d148.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "desc": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-07T10:49:47+00:00",
+   "iocs": "iocs/e850cf180f7a.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "desc": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "image": "",
+   "date": "2026-12-07T09:35:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API creden",
+   "image": "",
+   "date": "2026-12-07T09:34:17+00:00",
+   "iocs": "iocs/9c2be9c0187f.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "desc": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "image": "",
+   "date": "2026-12-07T08:30:41+00:00",
+   "iocs": "iocs/948a6179fce4.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
+   "date": "2026-12-07T08:28:10+00:00",
+   "iocs": "iocs/3b2f09876948.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "Aikido",
+   "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+   "link": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+   "desc": "Stolen CI credentials could let an attacker sign and publish HashiCorp releases. No malicious release found yet. Here's what to do until they're rotated. Category: Vulnerabilities & Threats",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b16750c96a4ec8ead12acc1_Group%202147256810.png",
+   "date": "2026-12-07T08:00:00+00:00",
+   "iocs": "iocs/e18de900ce66.txt",
+   "ioc_count": 11
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "desc": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-07T07:48:45+00:00",
+   "iocs": "iocs/9bdc03825a23.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "desc": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious Jav",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+   "date": "2026-12-07T06:16:21+00:00",
+   "iocs": "iocs/7ba5cdccf5e3.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "desc": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817,",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+   "date": "2026-12-07T05:42:14+00:00",
+   "iocs": "iocs/a41179952f24.txt",
+   "ioc_count": 4
+  },
   {
    "source": "SANS ISC",
    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
@@ -183,16 +407,6 @@
    "ioc_count": 1
   },
   {
-   "source": "BleepingComputer",
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "desc": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-   "image": "",
-   "date": "2026-12-04T21:56:42+00:00",
-   "iocs": "iocs/2fe91a352c37.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Aikido",
    "title": "Top software security tools for fintech and payments",
    "link": "https://www.aikido.dev/blog/top-software-security-tools-for-fintech",
@@ -217,16 +431,6 @@
    "date": "2026-12-04T20:39:25+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "desc": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-   "image": "",
-   "date": "2026-12-04T19:18:19+00:00",
-   "iocs": "iocs/759baee8b3a1.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Dark Reading",
    "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
@@ -241,14 +445,6 @@
    "desc": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-04T18:15:04+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "desc": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [..",
-   "image": "",
-   "date": "2026-12-04T18:09:49+00:00"
   },
   {
    "source": "RF The Record",
@@ -267,14 +463,6 @@
    "date": "2026-12-04T17:26:31+00:00",
    "iocs": "iocs/d896f99dd4cb.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "RF The Record",
-   "title": "DoorDash says AI tools used to steal user data",
-   "link": "https://therecord.media/doordash-data-breach-used-ai-tools",
-   "desc": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
-   "image": "",
-   "date": "2026-12-04T16:47:00+00:00"
   },
   {
    "source": "Dark Reading",
@@ -305,27 +493,11 @@
    "ioc_count": 5
   },
   {
-   "source": "BleepingComputer",
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "desc": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the ",
-   "image": "",
-   "date": "2026-12-04T15:00:10+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Who's Responsible for the AI Agents Running in Your Network?",
    "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
    "desc": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-04T15:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Texas investigating cyberattack on state environmental agency",
-   "link": "https://therecord.media/texas-cyberattack-environmental-outage",
-   "desc": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
-   "image": "",
    "date": "2026-12-04T15:00:00+00:00"
   },
   {
@@ -337,48 +509,12 @@
    "date": "2026-12-04T14:43:37+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "desc": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "image": "",
-   "date": "2026-12-04T14:15:23+00:00",
-   "iocs": "iocs/529eb14ae2c2.txt",
-   "ioc_count": 8
-  },
-  {
    "source": "Dark Reading",
    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
    "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-   "desc": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "desc": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-04T14:14:58+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Polish public health institute restricts IT access after cyber incident",
-   "link": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-   "desc": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
-   "image": "",
-   "date": "2026-12-04T14:13:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "desc": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on Secur",
-   "image": "",
-   "date": "2026-12-04T13:18:36+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "desc": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-   "image": "",
-   "date": "2026-12-04T13:05:24+00:00",
-   "iocs": "iocs/7a0e181a647a.txt",
-   "ioc_count": 8
   },
   {
    "source": "The Hacker News",
@@ -389,102 +525,6 @@
    "date": "2026-12-04T12:02:04+00:00",
    "iocs": "iocs/b28747164e93.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "desc": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-04T11:50:11+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "desc": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructio",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
-   "date": "2026-12-04T11:36:14+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "desc": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-04T11:34:01+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "desc": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned i",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
-   "date": "2026-12-04T11:01:47+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-   "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-   "desc": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on Secur",
-   "image": "",
-   "date": "2026-12-04T10:51:24+00:00",
-   "iocs": "iocs/1efb69db99c8.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "desc": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityW",
-   "image": "",
-   "date": "2026-12-04T10:42:06+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "desc": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared",
-   "image": "",
-   "date": "2026-12-04T08:54:17+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "desc": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-04T08:02:45+00:00",
-   "iocs": "iocs/63c4fcac7c2d.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "desc": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednes",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
-   "date": "2026-12-04T07:26:58+00:00",
-   "iocs": "iocs/1d8197261896.txt",
-   "ioc_count": 7
-  },
-  {
-   "source": "The Hacker News",
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "desc": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
-   "date": "2026-12-04T07:08:57+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension f",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
-   "date": "2026-12-04T04:19:14+00:00",
-   "iocs": "iocs/7dc9a163ecc1.txt",
-   "ioc_count": 3
   },
   {
    "source": "SANS ISC",
@@ -569,30 +609,12 @@
    "ioc_count": 4
   },
   {
-   "source": "The Hacker News",
-   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "desc": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-202",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg",
-   "date": "2026-12-03T18:23:43+00:00",
-   "iocs": "iocs/dcfb10888b4c.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Socket",
    "title": "Introducing Socket Zero: Automated Vulnerability Remediation at Scale",
    "link": "https://socket.dev/blog/zero?utm_medium=feed",
    "desc": "Socket Zero automates vulnerability remediation with upgrades and targeted patches, including fixes for 100% of known, patchable RubyGems CVEs.",
    "image": "",
    "date": "2026-12-03T17:01:14+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "desc": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on Se",
-   "image": "",
-   "date": "2026-12-03T16:51:28+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -711,14 +733,6 @@
    "date": "2026-12-02T15:00:42+00:00",
    "iocs": "iocs/af042f9fc227.txt",
    "ioc_count": 8
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "desc": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte1b65168e9679e0a/6af379bdf986ff173e0a7def/Lock_with_target-Alena_Butusava-GettyImages-2263307877.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-02T14:46:10+00:00"
   },
   {
    "source": "SANS ISC",
@@ -965,16 +979,6 @@
    "date": "2026-11-23T21:55:22+00:00",
    "iocs": "iocs/e07bf38c1a2c.txt",
    "ioc_count": 43
-  },
-  {
-   "source": "Aikido",
-   "title": "Hardened container images: STIGs, FIPS and FedRAMP explained",
-   "link": "https://www.aikido.dev/blog/hardened-container-images-stigs-fips-fedramp",
-   "desc": "Learn what makes a container image hardened, and how DISA STIGs, FIPS 140, NIST and FedRAMP fit together for teams in and outside federal work. Category: News",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b048ed9a11c72d492c47fe0_hardened%20images%20main.jpg",
-   "date": "2026-11-23T19:03:00+00:00",
-   "iocs": "iocs/492d4a3bd9a4.txt",
-   "ioc_count": 1
   },
   {
    "source": "Krebs on Security",
