@@ -1,9 +1,171 @@
 {
- "generated": "2026-12-07T16:20:01.784663+00:00",
+ "generated": "2026-12-08T05:15:03.043044+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "SANS ISC",
+   "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+   "link": "https://isc.sans.edu/diary/rss/33586",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-08T02:00:03+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "desc": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+   "image": "",
+   "date": "2026-12-08T01:25:53+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+   "desc": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIP",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/08_General_Category_1505x922-1.jpg",
+   "date": "2026-12-07T23:00:42+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "desc": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-07T22:53:21+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+   "link": "https://socket.dev/blog/github-mops-stealer?utm_medium=feed",
+   "desc": "Socket mapped a Mops Stealer campaign spanning 3,500+ GitHub repositories, using fake software downloads to steal credentials and developer data.",
+   "image": "",
+   "date": "2026-12-07T22:38:58+00:00",
+   "iocs": "iocs/1c2c7a43ac8f.txt",
+   "ioc_count": 147
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "desc": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "image": "",
+   "date": "2026-12-07T22:32:02+00:00",
+   "iocs": "iocs/4ce45e8eb6bd.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "desc": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "image": "",
+   "date": "2026-12-07T22:15:18+00:00",
+   "iocs": "iocs/20d60771357a.txt",
+   "ioc_count": 7
+  },
+  {
+   "source": "SANS ISC",
+   "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+   "link": "https://isc.sans.edu/diary/rss/33584",
+   "desc": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk",
+   "image": "",
+   "date": "2026-12-07T21:49:52+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "desc": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-07T21:35:47+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Top 6 open source AI pentesting tools in 2026",
+   "link": "https://www.aikido.dev/blog/top-open-source-ai-pentesting-tools",
+   "desc": "Compare the 6 best open source AI pentesting tools on coverage, context, data handling and more, from Aikido to Strix, Shannon and PentAGI. Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b1724f5d7ece27d715daf23_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-07T21:28:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+   "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
+   "desc": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+   "image": "",
+   "date": "2026-12-07T20:44:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "desc": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+   "image": "",
+   "date": "2026-12-07T20:30:40+00:00"
+  },
+  {
+   "source": "SANS ISC",
+   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+   "link": "https://isc.sans.edu/diary/rss/33582",
+   "desc": "If you&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor h",
+   "image": "",
+   "date": "2026-12-07T20:05:35+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "desc": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+   "image": "",
+   "date": "2026-12-07T18:25:28+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+   "desc": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-07T18:20:28+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "desc": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to C",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+   "date": "2026-12-07T17:50:04+00:00",
+   "iocs": "iocs/c70e756845d9.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "desc": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+   "image": "",
+   "date": "2026-12-07T16:22:00+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays",
+   "link": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
+   "desc": "NuGet adds staged publishing after years of Patch Tuesday delays, introducing new security controls for package releases and CI/CD workflows.",
+   "image": "",
+   "date": "2026-12-07T16:17:48+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "desc": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg",
+   "date": "2026-12-07T16:12:42+00:00",
+   "iocs": "iocs/940dbabdc7e3.txt",
+   "ioc_count": 60
+  },
   {
    "source": "Dark Reading",
    "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
@@ -69,6 +231,14 @@
    "desc": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared firs",
    "image": "",
    "date": "2026-12-07T13:25:47+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Top 6 AI pentesting tools for mobile applications",
+   "link": "https://www.aikido.dev/blog/top-ai-pentesting-tools-for-mobile-applications",
+   "desc": "Compare the 6 best AI pentesting tools for mobile applications on coverage, remediation, authentication and more, from Aikido to Novee, Ostorlab, and NowSecure Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abfaaa3f2a3aadb6e8aecd9_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-07T13:09:00+00:00"
   },
   {
    "source": "RF The Record",
@@ -160,12 +330,12 @@
   },
   {
    "source": "BleepingComputer",
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
    "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API creden",
    "image": "",
    "date": "2026-12-07T09:34:17+00:00",
-   "iocs": "iocs/9c2be9c0187f.txt",
+   "iocs": "iocs/ec032da732ad.txt",
    "ioc_count": 2
   },
   {
@@ -277,30 +447,6 @@
    "date": "2026-12-06T17:23:14+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "desc": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-   "image": "",
-   "date": "2026-12-06T15:13:25+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "desc": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "image": "",
-   "date": "2026-12-05T20:33:30+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "desc": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-   "image": "",
-   "date": "2026-12-05T19:29:11+00:00"
-  },
-  {
    "source": "SecurityWeek",
    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
@@ -323,24 +469,6 @@
    "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
    "date": "2026-12-05T17:28:53+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "desc": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-   "image": "",
-   "date": "2026-12-05T15:05:15+00:00",
-   "iocs": "iocs/2f1e07f4ee29.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "desc": "[...]",
-   "image": "",
-   "date": "2026-12-05T14:10:19+00:00"
   },
   {
    "source": "IC3 PSA",
@@ -415,16 +543,8 @@
    "date": "2026-12-04T21:37:00+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-   "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-   "desc": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
-   "image": "",
-   "date": "2026-12-04T21:00:00+00:00"
-  },
-  {
    "source": "Dark Reading",
-   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
    "desc": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&quality=80&disable=upscale",
@@ -447,14 +567,6 @@
    "date": "2026-12-04T18:15:04+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
-   "link": "https://therecord.media/artificial-intelligence-doj-regulation",
-   "desc": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI ",
-   "image": "",
-   "date": "2026-12-04T17:30:00+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
    "link": "https://isc.sans.edu/diary/rss/33576",
@@ -471,16 +583,6 @@
    "desc": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-04T16:25:19+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "desc": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png",
-   "date": "2026-12-04T16:16:11+00:00",
-   "iocs": "iocs/aed08a179ce4.txt",
-   "ioc_count": 2
   },
   {
    "source": "SecurityWeek",
@@ -515,16 +617,6 @@
    "desc": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-04T14:14:58+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "desc": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHu",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png",
-   "date": "2026-12-04T12:02:04+00:00",
-   "iocs": "iocs/b28747164e93.txt",
-   "ioc_count": 1
   },
   {
    "source": "SANS ISC",
@@ -643,14 +735,6 @@
    "date": "2026-12-03T09:50:00+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "desc": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-03T09:00:00+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
    "link": "https://isc.sans.edu/diary/rss/33546",
@@ -677,38 +761,6 @@
    "date": "2026-12-02T23:00:38+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-   "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-   "desc": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltda0bd4d289b9aab1/6b1088925ba44d3eafda3174/vieo_dotshock_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-02T21:57:23+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-   "desc": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-02T20:53:15+00:00"
-  },
-  {
-   "source": "SANS ISC",
-   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "link": "https://isc.sans.edu/diary/rss/33570",
-   "desc": "People who&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on &#x25;",
-   "image": "",
-   "date": "2026-12-02T20:15:39+00:00"
-  },
-  {
-   "source": "SANS ISC",
-   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "link": "https://isc.sans.edu/diary/rss/33562",
-   "desc": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers &#xe2;&#x20ac;&#x201c; whether in the form of identification of ",
-   "image": "",
-   "date": "2026-12-02T19:03:55+00:00"
-  },
-  {
    "source": "Socket",
    "title": "New Alerts UI, Repository Monitoring, and Alert Management Features",
    "link": "https://socket.dev/blog/new-alerts-ui-and-alert-management?utm_medium=feed",
@@ -733,14 +785,6 @@
    "date": "2026-12-02T15:00:42+00:00",
    "iocs": "iocs/af042f9fc227.txt",
    "ioc_count": 8
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-   "link": "https://isc.sans.edu/diary/rss/33566",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-02T02:00:02+00:00"
   },
   {
    "source": "Unit 42",
@@ -941,26 +985,6 @@
    "date": "2026-11-24T17:24:00+00:00"
   },
   {
-   "source": "Aikido",
-   "title": "Attackers use Hugging Face’s AI to make phishing pages",
-   "link": "https://www.aikido.dev/blog/hugging-face-phishing-pages",
-   "desc": "We found 42 phishing pages on Hugging Face Spaces, many built by prompting an AI website builder. All of them are offline now. Category: Vulnerabilities & Threats",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b05bd750db58a8f14489d1a_Hugging-Face_Feature.jpg",
-   "date": "2026-11-24T16:44:00+00:00",
-   "iocs": "iocs/3e358a8a8c84.txt",
-   "ioc_count": 8
-  },
-  {
-   "source": "Aikido",
-   "title": "What the ARTEX attacks tell defenders about AI pentesting",
-   "link": "https://www.aikido.dev/blog/artex-ai-pentesting-defenders",
-   "desc": "The FBI warned that attackers are using ARTEX, an open-source AI pentesting framework. Here is what it means for defenders and for teams weighing a build. Category: News",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b05b00be7d7da128170ff9c_Artex_Attack_Feature.png",
-   "date": "2026-11-24T15:47:00+00:00",
-   "iocs": "iocs/7c9e31b0cdb1.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Unit 42",
    "title": "Recent Trends and Tactics of Agentic AI Attacks",
    "link": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
@@ -969,16 +993,6 @@
    "date": "2026-11-24T15:00:19+00:00",
    "iocs": "iocs/7e4b24247986.txt",
    "ioc_count": 8
-  },
-  {
-   "source": "Socket",
-   "title": "13 Malicious NuGet Packages Target .NET Developers With Fake Job Assessments",
-   "link": "https://socket.dev/blog/malicious-nuget-packages-fake-job-assessments?utm_medium=feed",
-   "desc": "Socket researchers uncovered 13 malicious NuGet packages linked to fake developer job assessments, DLL side-loading, credential theft, and GitHub-based malware.",
-   "image": "",
-   "date": "2026-11-23T21:55:22+00:00",
-   "iocs": "iocs/e07bf38c1a2c.txt",
-   "ioc_count": 43
   },
   {
    "source": "Krebs on Security",
@@ -997,16 +1011,6 @@
    "date": "2026-11-20T22:00:25+00:00",
    "iocs": "iocs/b7f0e2a6724f.txt",
    "ioc_count": 63
-  },
-  {
-   "source": "Socket",
-   "title": "Hardening GitHub Actions Against Insider Threats",
-   "link": "https://socket.dev/blog/hardening-github-actions-against-insider-threats?utm_medium=feed",
-   "desc": "A practical guide to securing CI/CD pipelines against stolen credentials, covering GitHub Actions, trusted publishing, release approvals, and revocation.",
-   "image": "",
-   "date": "2026-11-19T19:17:08+00:00",
-   "iocs": "iocs/a3441af2a2c2.txt",
-   "ioc_count": 3
   },
   {
    "source": "Cisco Talos",
@@ -1149,16 +1153,6 @@
    "desc": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational sec",
    "image": "",
    "date": "2026-11-11T18:06:01+00:00"
-  },
-  {
-   "source": "Unit 42",
-   "title": "The XG Files: Falcon C2 Flying Under The (Browser) Radar",
-   "link": "https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/",
-   "desc": "We uncover Falcon C2, a browser-based threat framework targeting governments via malicious scripts, extensions, and the Antino implant. The post The XG Files: Falcon C2 Flying Under The (Browser) Radar appeared first on ",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/06_Malware_Category_1920x900-8.jpg",
-   "date": "2026-11-11T15:00:23+00:00",
-   "iocs": "iocs/9ad4b08f7262.txt",
-   "ioc_count": 35
   },
   {
    "source": "Cisco Talos",
