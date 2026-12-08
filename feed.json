@@ -1,9 +1,243 @@
 {
- "generated": "2026-12-08T05:15:03.043044+00:00",
+ "generated": "2026-12-08T16:54:07.906133+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "desc": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "image": "",
+   "date": "2026-12-08T16:41:24+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "desc": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first",
+   "image": "",
+   "date": "2026-12-08T16:29:40+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "desc": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattack",
+   "image": "",
+   "date": "2026-12-08T16:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "link": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "desc": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+   "image": "",
+   "date": "2026-12-08T15:45:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+   "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+   "desc": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8808aab5acecc1e4/6b17f8c088818e8633833b0f/iot-nils-ackermann-alamy.png?width=720&quality=80&disable=upscale",
+   "date": "2026-12-08T15:35:21+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "California lawmakers push aggressive new AI safety legislation",
+   "link": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+   "desc": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parti",
+   "image": "",
+   "date": "2026-12-08T15:08:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "desc": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-08T15:02:56+00:00",
+   "iocs": "iocs/b8da251808e4.txt",
+   "ioc_count": 11
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "desc": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain att",
+   "image": "",
+   "date": "2026-12-08T15:01:11+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "link": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+   "desc": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
+   "image": "",
+   "date": "2026-12-08T14:47:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "NYC pension fund says vendor incident exposed member data",
+   "link": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+   "desc": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+   "image": "",
+   "date": "2026-12-08T14:41:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+   "link": "https://therecord.media/munich-re-cyber-insurance-offline",
+   "desc": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
+   "image": "",
+   "date": "2026-12-08T14:40:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "desc": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on Sec",
+   "image": "",
+   "date": "2026-12-08T13:29:32+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+   "desc": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWe",
+   "image": "",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+   "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+   "desc": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&#038;A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-08T11:53:13+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "desc": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting to",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png",
+   "date": "2026-12-08T11:39:46+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+   "image": "",
+   "date": "2026-12-08T11:35:20+00:00",
+   "iocs": "iocs/c37e32ce8003.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "desc": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png",
+   "date": "2026-12-08T11:20:18+00:00",
+   "iocs": "iocs/cb0be675e5d0.txt",
+   "ioc_count": 6
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "desc": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solu",
+   "image": "",
+   "date": "2026-12-08T10:50:20+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "desc": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 i",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
+   "date": "2026-12-08T10:49:13+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "desc": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-08T10:40:24+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "desc": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek",
+   "image": "",
+   "date": "2026-12-08T10:30:19+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "desc": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+   "image": "",
+   "date": "2026-12-08T09:57:06+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "desc": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-08T08:57:35+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "desc": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
+   "date": "2026-12-08T08:48:17+00:00",
+   "iocs": "iocs/70d03caf778b.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "desc": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "image": "",
+   "date": "2026-12-08T08:38:40+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know m",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
+   "date": "2026-12-08T07:44:42+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "desc": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+   "image": "",
+   "date": "2026-12-08T07:36:09+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active explo",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
+   "date": "2026-12-08T06:10:57+00:00",
+   "iocs": "iocs/cfb9986f3870.txt",
+   "ioc_count": 2
+  },
   {
    "source": "SANS ISC",
    "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
@@ -91,14 +325,6 @@
    "date": "2026-12-07T21:28:00+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-   "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
-   "desc": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
-   "image": "",
-   "date": "2026-12-07T20:44:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "LG Energy Solution cyberattack disrupts global production",
    "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
@@ -139,14 +365,6 @@
    "date": "2026-12-07T17:50:04+00:00",
    "iocs": "iocs/c70e756845d9.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "RF The Record",
-   "title": "UN Refugee Agency says 660,000 impacted by data breach",
-   "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-   "desc": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
-   "image": "",
-   "date": "2026-12-07T16:22:00+00:00"
   },
   {
    "source": "Socket",
@@ -193,30 +411,6 @@
    "date": "2026-12-07T14:51:42+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Greece takes tax portal offline amid investigation into cyberattack",
-   "link": "https://therecord.media/greece-tax-portal-myaade-disruption",
-   "desc": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
-   "image": "",
-   "date": "2026-12-07T14:32:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-   "link": "https://therecord.media/reddit-online-safety-uk-fine",
-   "desc": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
-   "image": "",
-   "date": "2026-12-07T14:30:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-   "desc": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared f",
-   "image": "",
-   "date": "2026-12-07T14:26:42+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
@@ -225,28 +419,12 @@
    "date": "2026-12-07T13:44:30+00:00"
   },
   {
-   "source": "SecurityWeek",
-   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-   "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-   "desc": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared firs",
-   "image": "",
-   "date": "2026-12-07T13:25:47+00:00"
-  },
-  {
    "source": "Aikido",
    "title": "Top 6 AI pentesting tools for mobile applications",
    "link": "https://www.aikido.dev/blog/top-ai-pentesting-tools-for-mobile-applications",
    "desc": "Compare the 6 best AI pentesting tools for mobile applications on coverage, remediation, authentication and more, from Aikido to Novee, Ostorlab, and NowSecure Category: DevSec Tools & Comparisons",
    "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abfaaa3f2a3aadb6e8aecd9_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
    "date": "2026-12-07T13:09:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-   "link": "https://therecord.media/lg-energy-cyberattack-factories",
-   "desc": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
-   "image": "",
-   "date": "2026-12-07T13:00:00+00:00"
   },
   {
    "source": "The Hacker News",
@@ -259,14 +437,6 @@
    "ioc_count": 1
   },
   {
-   "source": "SecurityWeek",
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "desc": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-07T12:49:10+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "TeamViewer urges customers to patch max severity RCE chain",
    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
@@ -275,14 +445,6 @@
    "date": "2026-12-07T12:21:42+00:00",
    "iocs": "iocs/7902961a7a9a.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-   "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-   "desc": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-07T12:00:38+00:00"
   },
   {
    "source": "The Hacker News",
@@ -299,54 +461,6 @@
    "desc": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
    "image": "",
    "date": "2026-12-07T11:18:27+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "desc": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on Secur",
-   "image": "",
-   "date": "2026-12-07T11:03:36+00:00",
-   "iocs": "iocs/d1a525b5d148.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-   "desc": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-07T10:49:47+00:00",
-   "iocs": "iocs/e850cf180f7a.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "desc": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "image": "",
-   "date": "2026-12-07T09:35:00+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API creden",
-   "image": "",
-   "date": "2026-12-07T09:34:17+00:00",
-   "iocs": "iocs/ec032da732ad.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "desc": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-   "image": "",
-   "date": "2026-12-07T08:30:41+00:00",
-   "iocs": "iocs/948a6179fce4.txt",
-   "ioc_count": 2
   },
   {
    "source": "The Hacker News",
@@ -367,16 +481,6 @@
    "date": "2026-12-07T08:00:00+00:00",
    "iocs": "iocs/e18de900ce66.txt",
    "ioc_count": 11
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-   "desc": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-07T07:48:45+00:00",
-   "iocs": "iocs/9bdc03825a23.txt",
-   "ioc_count": 2
   },
   {
    "source": "The Hacker News",
@@ -407,52 +511,12 @@
    "date": "2026-12-07T02:15:11+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "desc": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "image": "",
-   "date": "2026-12-06T21:27:55+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
    "link": "https://isc.sans.edu/diary/rss/33578",
    "desc": "A new major Wireshark version was released: version 5.&#xd;",
    "image": "",
    "date": "2026-12-06T21:21:01+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "desc": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...",
-   "image": "",
-   "date": "2026-12-06T21:01:30+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "desc": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-   "image": "",
-   "date": "2026-12-06T18:36:49+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "desc": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter",
-   "image": "",
-   "date": "2026-12-06T17:23:14+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "desc": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first o",
-   "image": "",
-   "date": "2026-12-05T18:48:22+00:00"
   },
   {
    "source": "The Hacker News",
@@ -463,14 +527,6 @@
    "date": "2026-12-05T18:12:30+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
-   "date": "2026-12-05T17:28:53+00:00"
-  },
-  {
    "source": "IC3 PSA",
    "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
    "link": "https://www.ic3.gov/PSA/2026/PSA261205",
@@ -479,50 +535,6 @@
    "date": "2026-12-05T14:00:00+00:00",
    "iocs": "iocs/d45cf2f2687e.txt",
    "ioc_count": 102
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
-   "date": "2026-12-05T11:17:01+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "The State of Cybersecurity in the Age of AI",
-   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "desc": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expan",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
-   "date": "2026-12-05T11:16:48+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "desc": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Vee",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
-   "date": "2026-12-05T11:04:59+00:00",
-   "iocs": "iocs/c73bbbf48813.txt",
-   "ioc_count": 10
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "desc": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital righ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
-   "date": "2026-12-05T05:55:22+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
-   "date": "2026-12-05T05:51:09+00:00",
-   "iocs": "iocs/161b9f91c0fe.txt",
-   "ioc_count": 3
   },
   {
    "source": "Aikido",
@@ -583,16 +595,6 @@
    "desc": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-04T16:25:19+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "desc": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, A",
-   "image": "",
-   "date": "2026-12-04T15:13:53+00:00",
-   "iocs": "iocs/de833785de8e.txt",
-   "ioc_count": 5
   },
   {
    "source": "Dark Reading",
@@ -681,14 +683,6 @@
    "desc": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-03T21:23:04+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "desc": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-03T20:50:06+00:00"
   },
   {
    "source": "Cisco Talos",
