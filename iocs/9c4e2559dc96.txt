@@ -1,0 +1,20 @@
+IOC EXTRACTION - Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
+Source: https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+Extracted: 2026-12-10 22:15:24 UTC
+Total indicators: 7
+Indicators are DEFANGED (hxxp / [.]). Refang before use.
+Auto-extracted from article text. Verify before acting.
+================================================================
+
+CVEs (3)
+----------------------------------------
+CVE-2026-142383
+CVE-2026-147577
+CVE-2026-149137
+
+IPv4 (4)
+----------------------------------------
+107[.]149[.]105[.]246
+13[.]193[.]195[.]208
+166[.]88[.]100[.]226
+96[.]126[.]191[.]254
