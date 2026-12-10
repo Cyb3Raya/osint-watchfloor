@@ -1,9 +1,209 @@
 {
- "generated": "2026-12-09T15:29:18.381130+00:00",
+ "generated": "2026-12-10T05:56:46.119479+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "Cisco Talos",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+   "desc": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.&#xa0;CVE-2026-142748, dubbed &#x201c;NemesIIS&#x201d; is a critical pre-authentication remote code exe",
+   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_advisory.png",
+   "date": "2026-12-10T00:22:19+00:00",
+   "iocs": "iocs/db42679e286b.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "Aikido",
+   "title": "What checks your pull request must do when agents write the code",
+   "link": "https://www.aikido.dev/blog/pr-checks-for-ai-generated-code",
+   "desc": "Coding agents open pull requests faster than people can review them. Here are the eight checks every PR needs and why each must be precise enough to block. Category: News",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b19edb3b678bfb7048eca32_8_checks_request_Feature.png",
+   "date": "2026-12-10T00:01:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "desc": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed ",
+   "image": "",
+   "date": "2026-12-09T23:05:10+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "The Hidden Cost of Bias in Cybersecurity",
+   "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+   "desc": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in ",
+   "image": "",
+   "date": "2026-12-09T23:00:00+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Top Cobalt alternatives for pentesting (PTaaS) in 2026",
+   "link": "https://www.aikido.dev/blog/top-cobalt-alternatives-penetration-testing",
+   "desc": "Compare the top Cobalt alternatives for penetration testing as a service (PTaaS), from on-demand AI pentests to continuous penetration testing on every deploy. Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abeab47646285748e45cd47_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-09T22:53:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "desc": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-09T22:52:05+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Top Check Point alternatives for cloud and network security",
+   "link": "https://www.aikido.dev/blog/check-point-alternatives",
+   "desc": "Discover top Check Point alternatives for cloud and network security with better visibility, automation, and modern DevSecOps integrations. Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6ae399b205285d0373574224_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-09T22:39:00+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+   "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+   "desc": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/06_Vulnerabilities_1920x900-6.jpg",
+   "date": "2026-12-09T22:30:29+00:00",
+   "iocs": "iocs/2e140b33a217.txt",
+   "ioc_count": 11
+  },
+  {
+   "source": "RF The Record",
+   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+   "link": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "desc": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
+   "image": "",
+   "date": "2026-12-09T21:32:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "desc": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-09T21:14:07+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "desc": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "image": "",
+   "date": "2026-12-09T20:57:15+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "desc": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "image": "",
+   "date": "2026-12-09T20:11:08+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+   "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+   "desc": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+   "image": "",
+   "date": "2026-12-09T19:51:56+00:00",
+   "iocs": "iocs/bc590a9d4d31.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "Aikido",
+   "title": "HashiCorp suspends HCP Terraform after finding unauthorized access",
+   "link": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access",
+   "desc": "HashiCorp suspended HCP Terraform after finding unauthorized access. Learn what HashiCorp has confirmed and how HCP Terraform users can get ready to rotate credentials. Category: Vulnerabilities & Threats",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b199f692b5c16954d091724_hashicorp.png",
+   "date": "2026-12-09T18:36:00+00:00",
+   "iocs": "iocs/6e3e82a681a7.txt",
+   "ioc_count": 5
+  },
+  {
+   "source": "SANS ISC",
+   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+   "link": "https://isc.sans.edu/diary/rss/33592",
+   "desc": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
+   "image": "",
+   "date": "2026-12-09T18:20:17+00:00",
+   "iocs": "iocs/73fb1886a0be.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SANS ISC",
+   "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+   "link": "https://isc.sans.edu/diary/rss/33594",
+   "desc": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd;",
+   "image": "",
+   "date": "2026-12-09T18:12:08+00:00",
+   "iocs": "iocs/f012440ab613.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "Unit 42",
+   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+   "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+   "desc": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Lands",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Myth-Busting_Category_1505x922-1.jpg",
+   "date": "2026-12-09T17:40:58+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",
+   "link": "https://socket.dev/blog/npm-batch-approval?utm_medium=feed",
+   "desc": "Babel and thi.ng maintainers report release problems with npm's new batch approval workflow, raising concerns about package limits and non-atomic publishing.",
+   "image": "",
+   "date": "2026-12-09T17:40:49+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "link": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "desc": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+   "image": "",
+   "date": "2026-12-09T17:30:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "desc": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg",
+   "date": "2026-12-09T17:28:54+00:00",
+   "iocs": "iocs/be42a82a217a.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "desc": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?width=720&quality=80&disable=upscale",
+   "date": "2026-12-09T16:58:35+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "desc": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under",
+   "image": "",
+   "date": "2026-12-09T15:52:58+00:00",
+   "iocs": "iocs/c9e11de9164c.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "desc": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-09T15:41:45+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
@@ -11,6 +211,24 @@
    "desc": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations",
    "image": "",
    "date": "2026-12-09T15:01:11+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "desc": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with m",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg",
+   "date": "2026-12-09T14:54:01+00:00",
+   "iocs": "iocs/180c455b0154.txt",
+   "ioc_count": 5
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "desc": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at wa",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg",
+   "date": "2026-12-09T14:27:04+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -273,14 +491,6 @@
    "ioc_count": 4
   },
   {
-   "source": "RF The Record",
-   "title": "UK launches long-delayed National Cyber Action Plan",
-   "link": "https://therecord.media/uk-national-cyber-action-plan",
-   "desc": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ",
-   "image": "",
-   "date": "2026-12-09T00:00:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
@@ -292,7 +502,7 @@
    "source": "Dark Reading",
    "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
    "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-   "desc": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot;",
+   "desc": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-08T22:35:06+00:00"
   },
@@ -357,14 +567,6 @@
    "date": "2026-12-08T21:38:32+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "UK unveils rules to ban children under 16 from social media starting in May",
-   "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-   "desc": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
-   "image": "",
-   "date": "2026-12-08T21:30:00+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
    "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
@@ -381,40 +583,6 @@
    "date": "2026-12-08T20:55:48+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-   "desc": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-   "image": "",
-   "date": "2026-12-08T19:55:16+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "desc": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hi",
-   "image": "",
-   "date": "2026-12-08T19:34:56+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-   "link": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-   "desc": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
-   "image": "",
-   "date": "2026-12-08T19:23:00+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "desc": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-   "image": "",
-   "date": "2026-12-08T19:03:53+00:00",
-   "iocs": "iocs/22a8a809bdd6.txt",
-   "ioc_count": 2091
-  },
-  {
    "source": "SecurityWeek",
    "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
    "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
@@ -423,14 +591,6 @@
    "date": "2026-12-08T18:58:50+00:00",
    "iocs": "iocs/d96329d2abac.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New macOS malware hides remote access behind virtual display",
-   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-   "desc": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-   "image": "",
-   "date": "2026-12-08T18:55:03+00:00"
   },
   {
    "source": "Dark Reading",
@@ -449,14 +609,6 @@
    "date": "2026-12-08T16:41:03+00:00",
    "iocs": "iocs/32abeb0b4bac.txt",
    "ioc_count": 11
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-   "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-   "desc": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first",
-   "image": "",
-   "date": "2026-12-08T16:29:40+00:00"
   },
   {
    "source": "Dark Reading",
@@ -481,32 +633,6 @@
    "desc": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to ",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg",
    "date": "2026-12-08T12:50:20+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-   "desc": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting to",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png",
-   "date": "2026-12-08T11:39:46+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-   "desc": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png",
-   "date": "2026-12-08T11:20:18+00:00",
-   "iocs": "iocs/cb0be675e5d0.txt",
-   "ioc_count": 6
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-   "desc": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 i",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
-   "date": "2026-12-08T10:49:13+00:00"
   },
   {
    "source": "SANS ISC",
@@ -671,22 +797,6 @@
    "date": "2026-12-04T20:39:25+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
-   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-   "desc": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-04T18:59:17+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-   "desc": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-04T18:15:04+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
    "link": "https://isc.sans.edu/diary/rss/33576",
@@ -697,36 +807,12 @@
    "ioc_count": 1
   },
   {
-   "source": "Dark Reading",
-   "title": "November's Outages Are a Resilience Wake-up Call",
-   "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-   "desc": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-04T16:25:19+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Who's Responsible for the AI Agents Running in Your Network?",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-   "desc": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-04T15:00:00+00:00"
-  },
-  {
    "source": "Socket",
    "title": "Socket Zero Introduces Automated Remediation PRs",
    "link": "https://socket.dev/blog/automated-remediation-prs?utm_medium=feed",
    "desc": "Put vulnerability remediation on autopilot with automated security patches and intelligent dependency upgrades across your GitHub repositories.",
    "image": "",
    "date": "2026-12-04T14:43:37+00:00"
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-   "link": "https://isc.sans.edu/diary/rss/33574",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-04T02:30:12+00:00"
   },
   {
    "source": "Aikido",
@@ -743,14 +829,6 @@
    "desc": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42.",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_email_compromise_Category_1920x900.jpg",
    "date": "2026-12-03T23:00:13+00:00"
-  },
-  {
-   "source": "SANS ISC",
-   "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33568",
-   "desc": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving ",
-   "image": "",
-   "date": "2026-12-03T22:54:45+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -859,30 +937,12 @@
    "date": "2026-12-01T17:10:26+00:00"
   },
   {
-   "source": "Aikido",
-   "title": "Aikido Deep Review caught an XSS in WordPress only 10 minutes after it was committed",
-   "link": "https://www.aikido.dev/blog/wordpress-stored-xss-deep-review",
-   "desc": "A one-line WordPress change let authors hide JavaScript in images that ran in an admin's browser. Deep Review flagged it 10 minutes after the commit. Category: Vulnerabilities & Threats",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b0e16faccb8b067f6af5c87_Wordpress_Feature.jpg",
-   "date": "2026-12-01T15:38:00+00:00",
-   "iocs": "iocs/67a976a30014.txt",
-   "ioc_count": 4
-  },
-  {
    "source": "IC3 PSA",
    "title": "Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe",
    "link": "https://www.ic3.gov/PSA/2026/PSA261201",
    "desc": "",
    "image": "",
    "date": "2026-12-01T15:00:00+00:00"
-  },
-  {
-   "source": "Aikido",
-   "title": "Top AI pentesting tools for web applications in 2026",
-   "link": "https://www.aikido.dev/blog/top-ai-pentesting-tools-for-web-applications",
-   "desc": "Compare the 7 best AI pentesting tools for web applications on autonomy, source access, fixes and price, from Aikido to XBOW, Cobalt and NodeZero. Category: DevSec Tools & Comparisons",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6ac7e3fbbf2c331900c15793_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
-   "date": "2026-12-01T14:54:00+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -910,24 +970,6 @@
    "image": "",
    "date": "2026-11-30T14:19:45+00:00",
    "iocs": "iocs/a1e8f18692a3.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "Aikido",
-   "title": "Preparing for the future AI cryptography break",
-   "link": "https://www.aikido.dev/blog/prepare-for-ai-cryptography-break-rsa",
-   "desc": "Rumors say AI could break encryption like RSA. Learn what a real break would mean and how a cryptography inventory helps you prepare. Category: Vulnerabilities & Threats",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b0d9ea073019e097a3e3602_crypot%20break%20physics%20main.jpg",
-   "date": "2026-11-27T20:58:00+00:00"
-  },
-  {
-   "source": "Aikido",
-   "title": "What we learned from benchmarking ARTEX internally",
-   "link": "https://www.aikido.dev/blog/aikido-vs-artex",
-   "desc": "We ran ARTEX and Aikido's external network pentest on the same test environment. Aikido reported 31 findings against 13 for ARTEX, including 11 critical. Category: News",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b08904f2b7f8c31117ec77d_Aikido-x-Japan-Cloud_Feature.jpg",
-   "date": "2026-11-27T08:00:00+00:00",
-   "iocs": "iocs/20e788c98307.txt",
    "ioc_count": 2
   },
   {
@@ -991,14 +1033,6 @@
    "date": "2026-11-24T23:00:14+00:00",
    "iocs": "iocs/6d41187434b5.txt",
    "ioc_count": 12
-  },
-  {
-   "source": "Socket",
-   "title": "Socket Releases Free Patches for 100% of Critical CVEs in RubyGems",
-   "link": "https://socket.dev/blog/free-patches-critical-ruby-cves?utm_medium=feed",
-   "desc": "Fix critical RubyGems vulnerabilities without upgrading dependencies. Free security patches are now available with more ways to install and deploy them.",
-   "image": "",
-   "date": "2026-11-24T18:27:14+00:00"
   },
   {
    "source": "Unit 42",
@@ -1143,26 +1177,6 @@
    "ioc_count": 7
   },
   {
-   "source": "Unit 42",
-   "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors",
-   "link": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
-   "desc": "Our analysis of how attackers used the open-source Cairn AI agent framework to autonomously breach semiconductor, defense and civic targets. The post Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/AdobeStock_992950050-5.jpg",
-   "date": "2026-11-12T15:00:31+00:00",
-   "iocs": "iocs/4f6c490e5578.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "Unit 42",
-   "title": "ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know",
-   "link": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
-   "desc": "Learn what Unit 42 discovered about attacker use of AI-powered red team tools, and how to mitigate these attacks. The post ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know appeared first on Unit 42.",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/02_General_Category_1505x922.jpg",
-   "date": "2026-11-11T23:00:53+00:00",
-   "iocs": "iocs/b7b40a3784e9.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Krebs on Security",
    "title": "Who Runs the Ransomware Group Qilin?",
    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
@@ -1189,16 +1203,6 @@
    "date": "2026-11-10T21:55:03+00:00",
    "iocs": "iocs/6e299ce35745.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "Cisco Talos",
-   "title": "Bring a tent, I've got the coffee: Lessons from it-sa",
-   "link": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/",
-   "desc": "Thorsten may have had to camp out in Nuremberg to attend it-sa, but the real story is the initiative to add a formal IT Security apprenticeship program in Germany for the thousands of young hackers ready to join our side",
-   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/11/threat_source.jpg",
-   "date": "2026-11-05T19:00:00+00:00",
-   "iocs": "iocs/7514b820fe7b.txt",
-   "ioc_count": 5
   },
   {
    "source": "Krebs on Security",
