@@ -1,9 +1,19 @@
 {
- "generated": "2026-12-12T20:05:35.479300+00:00",
+ "generated": "2026-12-13T08:43:27.308608+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "desc": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing cam",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
+   "date": "2026-12-13T06:14:43+00:00",
+   "iocs": "iocs/69e168621df9.txt",
+   "ioc_count": 10
+  },
   {
    "source": "BleepingComputer",
    "title": "EVE Online data breach exposes players' real-world identities",
@@ -11,6 +21,22 @@
    "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
    "image": "",
    "date": "2026-12-12T17:50:56+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Top 7 Microsoft Defender for Cloud alternatives in 2026",
+   "link": "https://www.aikido.dev/blog/microsoft-defender-alternatives",
+   "desc": "Compare seven Microsoft Defender for Cloud alternatives for container fixes, patched images and runtime protection, with clear deployment trade-offs. Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abfaaa3f2a3aadb6e8aecd9_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-12T16:53:00+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Top Echo.ai alternatives for hardened container images in 2026",
+   "link": "https://www.aikido.dev/blog/echo-alternatives",
+   "desc": "Compare the top Echo alternatives in 2026, from tools that patch the base images you already run to hardened catalogs you'd migrate onto. Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6af1ac2925c0c66dbee7811a_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
+   "date": "2026-12-12T15:41:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -150,7 +176,7 @@
   },
   {
    "source": "Unit 42",
-   "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
    "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
    "desc": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microso",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/06_Vulnerabilities_1920x900-6.jpg",
@@ -164,7 +190,9 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
    "desc": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1552860f23981290/6b1c340a5d1fbe8010634876/keys-Cavan_Images-Getty-1202277730.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-11T18:26:41+00:00"
+   "date": "2026-12-11T18:26:41+00:00",
+   "iocs": "iocs/39a082dd1c14.txt",
+   "ioc_count": 3
   },
   {
    "source": "Dark Reading",
@@ -549,16 +577,6 @@
    "ioc_count": 7
   },
   {
-   "source": "The Hacker News",
-   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "desc": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg",
-   "date": "2026-12-10T18:44:25+00:00",
-   "iocs": "iocs/9c4e2559dc96.txt",
-   "ioc_count": 7
-  },
-  {
    "source": "Socket",
    "title": "Changelog Podcast: Ahmad Nassri on Securing Software in the Age of AI Agents",
    "link": "https://socket.dev/blog/changelog-ai-agents?utm_medium=feed",
@@ -726,7 +744,9 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
    "desc": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-09T15:41:45+00:00"
+   "date": "2026-12-09T15:41:45+00:00",
+   "iocs": "iocs/fe2405863c50.txt",
+   "ioc_count": 1
   },
   {
    "source": "Aikido",
@@ -770,7 +790,9 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
    "desc": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-08T22:35:06+00:00"
+   "date": "2026-12-08T22:35:06+00:00",
+   "iocs": "iocs/466f8486f418.txt",
+   "ioc_count": 11
   },
   {
    "source": "Aikido",
@@ -879,28 +901,12 @@
    "ioc_count": 1
   },
   {
-   "source": "Aikido",
-   "title": "Top software security tools for fintech and payments",
-   "link": "https://www.aikido.dev/blog/top-software-security-tools-for-fintech",
-   "desc": "Explore fintech software security tools covering SAST, AI pentesting, SCA, cloud security, and API security for payments and financial apps. Category: DevSec Tools & Comparisons",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abeab47646285748e45cd47_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
-   "date": "2026-12-04T21:37:00+00:00"
-  },
-  {
    "source": "Socket",
    "title": "Socket Zero Introduces Automated Remediation PRs",
    "link": "https://socket.dev/blog/automated-remediation-prs?utm_medium=feed",
    "desc": "Put vulnerability remediation on autopilot with automated security patches and intelligent dependency upgrades across your GitHub repositories.",
    "image": "",
    "date": "2026-12-04T14:43:37+00:00"
-  },
-  {
-   "source": "Aikido",
-   "title": "Top software security tools for healthcare in 2026",
-   "link": "https://www.aikido.dev/blog/top-software-security-tools-for-healthcare",
-   "desc": "Compare healthcare software security tools for SAST, AI pentesting, SCA, cloud security, and API security. Protect patient-facing applications. Category: DevSec Tools & Comparisons",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abeab47646285748e45cd47_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
-   "date": "2026-12-03T23:09:00+00:00"
   },
   {
    "source": "Unit 42",
