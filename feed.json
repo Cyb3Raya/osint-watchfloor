@@ -1,9 +1,25 @@
 {
- "generated": "2026-12-13T08:43:27.308608+00:00",
+ "generated": "2026-12-14T00:39:05.204676+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "desc": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "image": "",
+   "date": "2026-12-13T15:26:13+00:00"
+  },
+  {
+   "source": "SANS ISC",
+   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "link": "https://isc.sans.edu/diary/rss/33618",
+   "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is ",
+   "image": "",
+   "date": "2026-12-13T15:02:32+00:00"
+  },
   {
    "source": "The Hacker News",
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -198,7 +214,7 @@
    "source": "Dark Reading",
    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "desc": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "desc": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-11T18:24:17+00:00"
   },
@@ -515,16 +531,6 @@
    "ioc_count": 2
   },
   {
-   "source": "BleepingComputer",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "desc": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware",
-   "image": "",
-   "date": "2026-12-10T23:15:51+00:00",
-   "iocs": "iocs/3452fe20104f.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Dark Reading",
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
    "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
@@ -757,14 +763,6 @@
    "date": "2026-12-09T02:09:00+00:00",
    "iocs": "iocs/63254804f9be.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
-   "link": "https://isc.sans.edu/diary/rss/33590",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-09T02:00:02+00:00"
   },
   {
    "source": "Dark Reading",
