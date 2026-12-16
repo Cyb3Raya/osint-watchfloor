@@ -1,9 +1,177 @@
 {
- "generated": "2026-12-16T16:52:46.420336+00:00",
+ "generated": "2026-12-16T23:21:52.006455+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "Unit 42",
+   "title": "The Future of OAuth Threats",
+   "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "desc": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/08_Opinion_Category_1505x922.jpg",
+   "date": "2026-12-16T23:00:45+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "desc": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "image": "",
+   "date": "2026-12-16T22:32:21+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "desc": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-16T22:23:17+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "desc": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "image": "",
+   "date": "2026-12-16T21:37:40+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "link": "https://therecord.media/warner-senate-intelligence-ai",
+   "desc": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture t",
+   "image": "",
+   "date": "2026-12-16T21:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "desc": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+   "image": "",
+   "date": "2026-12-16T20:52:00+00:00",
+   "iocs": "iocs/688d050c9b7d.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "desc": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "image": "",
+   "date": "2026-12-16T20:46:03+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "desc": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+   "image": "",
+   "date": "2026-12-16T20:43:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "desc": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "image": "",
+   "date": "2026-12-16T20:42:34+00:00",
+   "iocs": "iocs/f01c21f5df2e.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "Dark Reading",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "desc": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-16T20:38:20+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "desc": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
+   "date": "2026-12-16T19:26:51+00:00",
+   "iocs": "iocs/9899deee36c6.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "desc": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices",
+   "image": "",
+   "date": "2026-12-16T19:04:36+00:00",
+   "iocs": "iocs/066f79af961a.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "States sue AI giants to halt development of new models",
+   "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "desc": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their",
+   "image": "",
+   "date": "2026-12-16T18:54:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "desc": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+   "date": "2026-12-16T18:49:03+00:00",
+   "iocs": "iocs/18a8f2f67d7b.txt",
+   "ioc_count": 6
+  },
+  {
+   "source": "Socket",
+   "title": "Rhys Arkins Joins Socket as Head of Product, Autonomous Remediation",
+   "link": "https://socket.dev/blog/rhys-arkins-joins-socket?utm_medium=feed",
+   "desc": "The creator of Renovate shares his vision for autonomous remediation and how AI is transforming dependency management.",
+   "image": "",
+   "date": "2026-12-16T18:18:14+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "desc": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "image": "",
+   "date": "2026-12-16T18:15:05+00:00",
+   "iocs": "iocs/4d78e6cfa35c.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "RF The Record",
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+   "desc": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+   "image": "",
+   "date": "2026-12-16T17:24:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+   "date": "2026-12-16T17:00:55+00:00",
+   "iocs": "iocs/a55e01e3a2a4.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "desc": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
+   "date": "2026-12-16T16:56:17+00:00",
+   "iocs": "iocs/af2ba41796a2.txt",
+   "ioc_count": 1
+  },
   {
    "source": "BleepingComputer",
    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
@@ -61,16 +229,8 @@
    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
    "desc": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdcc1be18531482a3/64f0a38a3f0a224d5f9e1257/private-1647769_1920.jpg?width=720&quality=80&disable=upscale",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-16T14:46:24+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-   "link": "https://therecord.media/czech-republic-cyberattack-babis",
-   "desc": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-   "image": "",
-   "date": "2026-12-16T14:45:00+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -81,14 +241,6 @@
    "date": "2026-12-16T14:22:28+00:00",
    "iocs": "iocs/8d4960a1058a.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "RF The Record",
-   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-   "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-   "desc": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, ge",
-   "image": "",
-   "date": "2026-12-16T13:30:00+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -120,7 +272,7 @@
    "source": "The Hacker News",
    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "desc": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis",
+   "desc": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of th",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
    "date": "2026-12-16T12:54:08+00:00",
    "iocs": "iocs/25fccf9df3fa.txt",
@@ -183,16 +335,6 @@
    "date": "2026-12-16T11:08:31+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-   "link": "https://therecord.media/nemesiis-autohunt",
-   "desc": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
-   "image": "",
-   "date": "2026-12-16T11:02:00+00:00",
-   "iocs": "iocs/3c72fbbc6ebb.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Cisco Talos",
    "title": "Bridging PR and cyber research with Blake Thompson Heuer",
    "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
@@ -207,16 +349,6 @@
    "desc": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
    "image": "",
    "date": "2026-12-16T10:54:04+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "link": "https://therecord.media/trend-micro-nemesiis-breach",
-   "desc": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
-   "image": "",
-   "date": "2026-12-16T10:32:00+00:00",
-   "iocs": "iocs/609105b06808.txt",
-   "ioc_count": 1
   },
   {
    "source": "The Hacker News",
@@ -283,14 +415,6 @@
    "date": "2026-12-16T07:14:09+00:00",
    "iocs": "iocs/a2a123c48734.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "RF The Record",
-   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-   "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-   "desc": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm E",
-   "image": "",
-   "date": "2026-12-16T07:00:00+00:00"
   },
   {
    "source": "The Hacker News",
@@ -368,7 +492,7 @@
    "source": "Dark Reading",
    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
    "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-15T22:23:42+00:00"
   },
@@ -397,16 +521,6 @@
    "date": "2026-12-15T20:53:52+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "desc": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "image": "",
-   "date": "2026-12-15T20:00:03+00:00",
-   "iocs": "iocs/d7f0924d219c.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Dark Reading",
    "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
    "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
@@ -433,14 +547,6 @@
    "ioc_count": 2
   },
   {
-   "source": "BleepingComputer",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "desc": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "image": "",
-   "date": "2026-12-15T16:18:25+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
@@ -449,24 +555,6 @@
    "date": "2026-12-15T16:10:25+00:00",
    "iocs": "iocs/53894a3d6465.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "desc": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials",
-   "image": "",
-   "date": "2026-12-15T16:00:30+00:00",
-   "iocs": "iocs/14a6436aaf2e.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "desc": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organ",
-   "image": "",
-   "date": "2026-12-15T15:01:11+00:00"
   },
   {
    "source": "Unit 42",
@@ -507,62 +595,6 @@
    "date": "2026-12-15T13:10:28+00:00",
    "iocs": "iocs/4b10381f5a44.txt",
    "ioc_count": 10
-  },
-  {
-   "source": "The Hacker News",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "desc": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg",
-   "date": "2026-12-15T12:40:00+00:00",
-   "iocs": "iocs/b1149635f405.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "desc": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS sc",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
-   "date": "2026-12-15T12:35:00+00:00",
-   "iocs": "iocs/0523098e8283.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "desc": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "image": "",
-   "date": "2026-12-15T11:14:19+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "desc": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your ris",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
-   "date": "2026-12-15T11:00:00+00:00",
-   "iocs": "iocs/dd800cac0cab.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "desc": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-   "image": "",
-   "date": "2026-12-15T09:54:27+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "desc": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-14274",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg",
-   "date": "2026-12-15T09:27:30+00:00",
-   "iocs": "iocs/69cb2faea04d.txt",
-   "ioc_count": 5
   },
   {
    "source": "SANS ISC",
@@ -711,12 +743,12 @@
    "ioc_count": 3
   },
   {
-   "source": "Dark Reading",
-   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-   "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "desc": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-11T18:24:17+00:00"
+   "source": "Aikido",
+   "title": "Testing Aikido Sidequest against an AI attacker",
+   "link": "https://www.aikido.dev/blog/aikido-zen-sidequest-ai-attacker-decoys-testing",
+   "desc": "We ran the AI attack framework ARTEX against apps protected by Aikido Sidequest. With decoys on, it found 54% fewer vulnerabilities in an hour. Category: Research",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b1c14a8ab1174a64429f77a_Introducing-Sidequests_Feature.jpg",
+   "date": "2026-12-11T16:04:00+00:00"
   },
   {
    "source": "Krebs on Security",
@@ -747,14 +779,6 @@
    "date": "2026-12-11T01:30:30+00:00",
    "iocs": "iocs/63e182aec97d.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "desc": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-10T21:43:49+00:00"
   },
   {
    "source": "Aikido",
@@ -949,14 +973,6 @@
    "date": "2026-12-07T16:17:48+00:00"
   },
   {
-   "source": "Aikido",
-   "title": "Top 6 AI pentesting tools for mobile applications",
-   "link": "https://www.aikido.dev/blog/top-ai-pentesting-tools-for-mobile-applications",
-   "desc": "Compare the 6 best AI pentesting tools for mobile applications on coverage, remediation, authentication and more, from Aikido to Novee, Ostorlab, and NowSecure Category: DevSec Tools & Comparisons",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abfaaa3f2a3aadb6e8aecd9_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
-   "date": "2026-12-07T13:09:00+00:00"
-  },
-  {
    "source": "IC3 PSA",
    "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
    "link": "https://www.ic3.gov/PSA/2026/PSA261205",
@@ -991,14 +1007,6 @@
    "date": "2026-12-03T19:00:00+00:00",
    "iocs": "iocs/c65ce287a0d8.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "Socket",
-   "title": "Introducing Socket Zero: Automated Vulnerability Remediation at Scale",
-   "link": "https://socket.dev/blog/zero?utm_medium=feed",
-   "desc": "Socket Zero automates vulnerability remediation with upgrades and targeted patches, including fixes for 100% of known, patchable RubyGems CVEs.",
-   "image": "",
-   "date": "2026-12-03T17:01:14+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -1145,16 +1153,6 @@
    "desc": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud",
    "image": "",
    "date": "2026-11-21T00:36:39+00:00"
-  },
-  {
-   "source": "Unit 42",
-   "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
-   "link": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
-   "desc": "Our analysis of Com affiliate vishing attacks, cloud data theft and extortion campaigns targeting healthcare and finance, with actionable defense guidance. The post Dialing for Data: Inside the Com’s High-Profile Heists ",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/12_Cybercrime_Category_1920x900.jpg",
-   "date": "2026-11-20T22:00:25+00:00",
-   "iocs": "iocs/b7f0e2a6724f.txt",
-   "ioc_count": 63
   },
   {
    "source": "Cisco Talos",
