@@ -1,0 +1,29 @@
+IOC EXTRACTION - Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs
+Source: https://socket.dev/blog/bex-compromise?utm_medium=feed
+Extracted: 2026-12-16 05:43:04 UTC
+Total indicators: 10
+Indicators are DEFANGED (hxxp / [.]). Refang before use.
+Auto-extracted from article text. Verify before acting.
+================================================================
+
+IPv4 (1)
+----------------------------------------
+109[.]238[.]87[.]4
+
+Domains (1)
+----------------------------------------
+cluster-diagnose[.]sh
+
+URLs (1)
+----------------------------------------
+hxxp://109[.]238[.]87[.]4:46001/i126
+
+SHA1 (7)
+----------------------------------------
+28fbd81eff0debf4455c007d85615dcccc1d3d3a
+3789d80a6f6d11d7df03a6eaf74bb659d75589e3
+58f4566baadf028b84de0e97442b4fa36148090e
+64453c172c5a03a418ec1b38527be004fcfadca4
+6e60e6f06fc764f10e287492093215ceed546926
+8d90bfee986e84d9023ffc282732296ee71c76c5
+9f600c7cc5e449cbfd81129b5ed835a80b518792
