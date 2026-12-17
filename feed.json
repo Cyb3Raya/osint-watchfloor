@@ -1,9 +1,107 @@
 {
- "generated": "2026-12-17T16:56:08.745523+00:00",
+ "generated": "2026-12-17T20:59:54.007564+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "desc": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "image": "",
+   "date": "2026-12-17T20:19:23+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Critical Node.js JSON.parse() RCE (CVE-2026-143945)",
+   "link": "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945",
+   "desc": "CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6ada61f7dd80b0b9882be242_Node-JS_Feature.jpg",
+   "date": "2026-12-17T20:10:00+00:00",
+   "iocs": "iocs/530ae634379e.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "desc": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+   "date": "2026-12-17T19:48:21+00:00",
+   "iocs": "iocs/af1fcb95c075.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "desc": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than gove",
+   "image": "",
+   "date": "2026-12-17T19:33:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "desc": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "image": "",
+   "date": "2026-12-17T19:24:00+00:00"
+  },
+  {
+   "source": "Cisco Talos",
+   "title": "Pour one out for our incident response friends",
+   "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+   "desc": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_source-2.jpg",
+   "date": "2026-12-17T19:00:00+00:00",
+   "iocs": "iocs/e8bd42d86fca.txt",
+   "ioc_count": 9
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "desc": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
+   "date": "2026-12-17T18:55:47+00:00",
+   "iocs": "iocs/1a4b4bb3f56f.txt",
+   "ioc_count": 9
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "desc": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on ",
+   "image": "",
+   "date": "2026-12-17T18:35:51+00:00",
+   "iocs": "iocs/a8e86eb52820.txt",
+   "ioc_count": 5
+  },
+  {
+   "source": "RF The Record",
+   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "link": "https://therecord.media/canada-alberta-cyberattack-data",
+   "desc": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+   "image": "",
+   "date": "2026-12-17T17:45:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "desc": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+   "image": "",
+   "date": "2026-12-17T17:32:37+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "Introducing the Socket Shield Partner Program",
+   "link": "https://socket.dev/blog/socket-shield-partner-program?utm_medium=feed",
+   "desc": "Our new channel program launches with 15 strategic partners, including GuidePoint Security, and three tiers of commercial and technical benefits.",
+   "image": "",
+   "date": "2026-12-17T16:56:19+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -105,18 +203,10 @@
    "ioc_count": 1
   },
   {
-   "source": "RF The Record",
-   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-   "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-   "desc": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55",
-   "image": "",
-   "date": "2026-12-17T14:15:00+00:00"
-  },
-  {
    "source": "Aikido",
-   "title": "PHP critical security release, 17 December",
+   "title": "PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630)",
    "link": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
-   "desc": "PHP shipped critical security fixes for all supported versions on 17 December 2026. Check if you're affected and upgrade, or use patched Aikido Images. Category: Vulnerabilities & Threats",
+   "desc": "PHP shipped critical fixes for all supported versions on 17 December 2026, including CVE-2026-151070. Check if you're affected and patch with Aikido Images. Category: Vulnerabilities & Threats",
    "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6ad81b57a698f62913b5f8fa_PHP_Feature.jpg",
    "date": "2026-12-17T14:00:00+00:00",
    "iocs": "iocs/4c48b6a6ddbb.txt",
@@ -139,14 +229,6 @@
    "desc": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
    "image": "",
    "date": "2026-12-17T13:24:48+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Germany commandeers Android malware to alert victims to device infections",
-   "link": "https://therecord.media/germany-android-malware-infection",
-   "desc": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infe",
-   "image": "",
-   "date": "2026-12-17T13:00:00+00:00"
   },
   {
    "source": "The Hacker News",
@@ -389,16 +471,6 @@
    "date": "2026-12-16T20:46:03+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "desc": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "image": "",
-   "date": "2026-12-16T20:42:34+00:00",
-   "iocs": "iocs/f01c21f5df2e.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Dark Reading",
    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
@@ -407,52 +479,12 @@
    "date": "2026-12-16T20:38:20+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "desc": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
-   "date": "2026-12-16T19:26:51+00:00",
-   "iocs": "iocs/9899deee36c6.txt",
-   "ioc_count": 3
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "desc": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices",
-   "image": "",
-   "date": "2026-12-16T19:04:36+00:00",
-   "iocs": "iocs/066f79af961a.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "desc": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
-   "date": "2026-12-16T18:49:03+00:00",
-   "iocs": "iocs/18a8f2f67d7b.txt",
-   "ioc_count": 6
-  },
-  {
    "source": "Socket",
    "title": "Rhys Arkins Joins Socket as Head of Product, Autonomous Remediation",
    "link": "https://socket.dev/blog/rhys-arkins-joins-socket?utm_medium=feed",
    "desc": "The creator of Renovate shares his vision for autonomous remediation and how AI is transforming dependency management.",
    "image": "",
    "date": "2026-12-16T18:18:14+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "desc": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-   "image": "",
-   "date": "2026-12-16T18:15:05+00:00",
-   "iocs": "iocs/4d78e6cfa35c.txt",
-   "ioc_count": 1
   },
   {
    "source": "Dark Reading",
@@ -505,16 +537,6 @@
    "desc": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWee",
    "image": "",
    "date": "2026-12-16T13:00:23+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-   "desc": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-16T12:30:20+00:00",
-   "iocs": "iocs/7703f70ee991.txt",
-   "ioc_count": 1
   },
   {
    "source": "Cisco Talos",
@@ -935,14 +957,6 @@
    "date": "2026-12-08T22:32:00+00:00"
   },
   {
-   "source": "Aikido",
-   "title": "Top software security tools for SaaS companies",
-   "link": "https://www.aikido.dev/blog/top-software-security-tools-for-saas",
-   "desc": "Compare SaaS software security tools for SAST, AI pentesting, SCA, cloud security, and secrets scanning. Secure development from code to cloud. Category: DevSec Tools & Comparisons",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b1724f5d7ece27d715daf23_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
-   "date": "2026-12-08T21:54:00+00:00"
-  },
-  {
    "source": "Cisco Talos",
    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
    "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
@@ -987,14 +1001,6 @@
    "date": "2026-12-05T14:00:00+00:00",
    "iocs": "iocs/d45cf2f2687e.txt",
    "ioc_count": 102
-  },
-  {
-   "source": "Socket",
-   "title": "Socket Zero Introduces Automated Remediation PRs",
-   "link": "https://socket.dev/blog/automated-remediation-prs?utm_medium=feed",
-   "desc": "Put vulnerability remediation on autopilot with automated security patches and intelligent dependency upgrades across your GitHub repositories.",
-   "image": "",
-   "date": "2026-12-04T14:43:37+00:00"
   },
   {
    "source": "Unit 42",
@@ -1205,16 +1211,6 @@
    "desc": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize ",
    "image": "",
    "date": "2026-11-18T02:52:04+00:00"
-  },
-  {
-   "source": "Cisco Talos",
-   "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
-   "link": "https://blog.talosintelligence.com/java4shell/",
-   "desc": "Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE).",
-   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/11/threat_advisory-1.jpg",
-   "date": "2026-11-18T01:53:03+00:00",
-   "iocs": "iocs/65b2d3b6eed8.txt",
-   "ioc_count": 2
   },
   {
    "source": "Google GTIG",
