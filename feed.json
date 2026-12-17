@@ -1,9 +1,27 @@
 {
- "generated": "2026-12-16T23:21:52.006455+00:00",
+ "generated": "2026-12-17T03:31:25.993576+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "SANS ISC",
+   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+   "link": "https://isc.sans.edu/diary/rss/33634",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-17T02:55:12+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "desc": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "image": "",
+   "date": "2026-12-17T01:34:34+00:00",
+   "iocs": "iocs/9fa8a75a384e.txt",
+   "ioc_count": 1
+  },
   {
    "source": "Unit 42",
    "title": "The Future of OAuth Threats",
@@ -513,14 +531,6 @@
    "date": "2026-12-15T21:06:58+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "desc": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "image": "",
-   "date": "2026-12-15T20:53:52+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
    "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
@@ -759,16 +769,6 @@
    "date": "2026-12-11T13:07:34+00:00",
    "iocs": "iocs/351cb2b1df9c.txt",
    "ioc_count": 14
-  },
-  {
-   "source": "SANS ISC",
-   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-   "link": "https://isc.sans.edu/diary/rss/33604",
-   "desc": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in",
-   "image": "",
-   "date": "2026-12-11T12:37:07+00:00",
-   "iocs": "iocs/31f4553f1469.txt",
-   "ioc_count": 4
   },
   {
    "source": "Cisco Talos",
