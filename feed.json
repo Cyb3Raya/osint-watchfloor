@@ -1,9 +1,121 @@
 {
- "generated": "2026-12-18T12:14:23.734780+00:00",
+ "generated": "2026-12-18T17:45:55.777601+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "RF The Record",
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "desc": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2",
+   "image": "",
+   "date": "2026-12-18T15:22:00+00:00",
+   "iocs": "iocs/dac1308081e2.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "desc": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+   "image": "",
+   "date": "2026-12-18T15:21:00+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+   "desc": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-En",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Cloud_cybersecurity_research_Overview_1920x900-4.jpg",
+   "date": "2026-12-18T15:00:21+00:00",
+   "iocs": "iocs/9b0476340146.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "desc": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing",
+   "image": "",
+   "date": "2026-12-18T15:00:10+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+   "desc": "If your team can't report time to ownership, you need to build that metric.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltccae1f4c0bc1f07b/6b243519400993209595ae8a/key_-_vijaya_5712_-_Getty-154366584.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-18T15:00:00+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
+   "link": "https://socket.dev/blog/vlad-kachur-securing-ai-development?utm_medium=feed",
+   "desc": "Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and what it takes to keep a growing startup m",
+   "image": "",
+   "date": "2026-12-18T14:54:26+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "desc": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google&#8217;s",
+   "image": "",
+   "date": "2026-12-18T14:36:17+00:00",
+   "iocs": "iocs/383953c94418.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "desc": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on Security",
+   "image": "",
+   "date": "2026-12-18T14:31:09+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "desc": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously insta",
+   "image": "",
+   "date": "2026-12-18T14:20:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+   "desc": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "desc": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-18T12:53:57+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "desc": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following R",
+   "image": "",
+   "date": "2026-12-18T12:20:42+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "desc": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
+   "date": "2026-12-18T12:02:23+00:00",
+   "iocs": "iocs/cc0805a8f1cf.txt",
+   "ioc_count": 1
+  },
   {
    "source": "SecurityWeek",
    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
@@ -13,6 +125,34 @@
    "date": "2026-12-18T11:41:57+00:00",
    "iocs": "iocs/f1a5853a4ff9.txt",
    "ioc_count": 3
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "desc": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
+   "date": "2026-12-18T11:37:38+00:00",
+   "iocs": "iocs/f2b31041d236.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "desc": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches ",
+   "image": "",
+   "date": "2026-12-18T11:26:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "desc": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications ha",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
+   "date": "2026-12-18T11:25:19+00:00",
+   "iocs": "iocs/f820ea709164.txt",
+   "ioc_count": 1
   },
   {
    "source": "BleepingComputer",
@@ -51,6 +191,14 @@
    "desc": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
    "image": "",
    "date": "2026-12-18T10:20:40+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "desc": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "image": "",
+   "date": "2026-12-18T09:17:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -167,30 +315,6 @@
    "date": "2026-12-18T01:04:20+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "desc": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches ",
-   "image": "",
-   "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "desc": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-   "image": "",
-   "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-   "desc": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
-   "image": "",
-   "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
    "source": "Socket",
    "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
    "link": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
@@ -199,6 +323,14 @@
    "date": "2026-12-17T23:34:57+00:00",
    "iocs": "iocs/90dbd98cb493.txt",
    "ioc_count": 1
+  },
+  {
+   "source": "Dark Reading",
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "desc": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-17T22:55:02+00:00"
   },
   {
    "source": "Dark Reading",
@@ -255,14 +387,6 @@
    "ioc_count": 2
   },
   {
-   "source": "RF The Record",
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-   "desc": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than gove",
-   "image": "",
-   "date": "2026-12-17T19:33:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "Redis suffers security breach exposing customer database backups",
    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
@@ -299,14 +423,6 @@
    "date": "2026-12-17T18:35:51+00:00",
    "iocs": "iocs/a8e86eb52820.txt",
    "ioc_count": 5
-  },
-  {
-   "source": "RF The Record",
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "link": "https://therecord.media/canada-alberta-cyberattack-data",
-   "desc": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-   "image": "",
-   "date": "2026-12-17T17:45:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -411,16 +527,6 @@
    "ioc_count": 4
   },
   {
-   "source": "The Hacker News",
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "desc": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto'",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
-   "date": "2026-12-17T13:51:19+00:00",
-   "iocs": "iocs/68173a704666.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "BleepingComputer",
    "title": "TikTok fined $2 bilion in Europe over addictive design",
    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
@@ -429,52 +535,12 @@
    "date": "2026-12-17T13:24:48+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "desc": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, dis",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
-   "date": "2026-12-17T12:57:41+00:00",
-   "iocs": "iocs/e23978a4067d.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "desc": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png",
-   "date": "2026-12-17T12:40:00+00:00",
-   "iocs": "iocs/fba74147c8a8.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "desc": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first o",
-   "image": "",
-   "date": "2026-12-17T12:34:51+00:00",
-   "iocs": "iocs/73a9d53df527.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
    "desc": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
    "image": "",
    "date": "2026-12-17T12:21:42+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "desc": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeare",
-   "image": "",
-   "date": "2026-12-17T11:53:15+00:00",
-   "iocs": "iocs/cfccaaca34d8.txt",
-   "ioc_count": 3
   },
   {
    "source": "SANS ISC",
@@ -494,34 +560,6 @@
    "image": "",
    "date": "2026-12-17T11:19:46+00:00",
    "iocs": "iocs/16149837b781.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "desc": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWe",
-   "image": "",
-   "date": "2026-12-17T10:54:33+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "desc": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-17T10:37:49+00:00",
-   "iocs": "iocs/a2cbd62e0927.txt",
-   "ioc_count": 5
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "desc": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-   "image": "",
-   "date": "2026-12-17T10:00:00+00:00",
-   "iocs": "iocs/e49371dcb3da.txt",
    "ioc_count": 2
   },
   {
@@ -681,14 +719,6 @@
    "date": "2026-12-15T21:06:58+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-   "desc": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte501832a54d78d89/6ad8ee8ba10b5733db901071/worms-Tatiana_Maksimova-Getty-2162542629.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-15T17:46:26+00:00"
-  },
-  {
    "source": "Unit 42",
    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
    "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
@@ -733,24 +763,6 @@
    "desc": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first o",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/05_General_Category_1505x922.jpg",
    "date": "2026-12-14T23:00:26+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-   "desc": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-14T22:32:08+00:00",
-   "iocs": "iocs/bee3b8a25342.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "Dark Reading",
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-   "desc": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7feb2db9688fe0df/6b204acc1727868b8c63c540/Hacking_Chinese_flag_background-Bill_Hinton_Photography-GettyImages-591881449.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-14T20:49:59+00:00"
   },
   {
    "source": "Socket",
@@ -1003,16 +1015,6 @@
    "date": "2026-12-07T23:00:42+00:00"
   },
   {
-   "source": "Socket",
-   "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
-   "link": "https://socket.dev/blog/github-mops-stealer?utm_medium=feed",
-   "desc": "Socket mapped a Mops Stealer campaign spanning 3,500+ GitHub repositories, using fake software downloads to steal credentials and developer data.",
-   "image": "",
-   "date": "2026-12-07T22:38:58+00:00",
-   "iocs": "iocs/1c2c7a43ac8f.txt",
-   "ioc_count": 147
-  },
-  {
    "source": "IC3 PSA",
    "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
    "link": "https://www.ic3.gov/PSA/2026/PSA261205",
@@ -1167,16 +1169,6 @@
    "date": "2026-11-24T23:00:14+00:00",
    "iocs": "iocs/6d41187434b5.txt",
    "ioc_count": 12
-  },
-  {
-   "source": "Unit 42",
-   "title": "Recent Trends and Tactics of Agentic AI Attacks",
-   "link": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
-   "desc": "We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic AI A",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/AdobeStock_260323351-2.jpeg",
-   "date": "2026-11-24T15:00:19+00:00",
-   "iocs": "iocs/7e4b24247986.txt",
-   "ioc_count": 8
   },
   {
    "source": "Krebs on Security",
