@@ -1,9 +1,125 @@
 {
- "generated": "2026-12-18T05:54:12.938357+00:00",
+ "generated": "2026-12-18T12:14:23.734780+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "desc": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared firs",
+   "image": "",
+   "date": "2026-12-18T11:41:57+00:00",
+   "iocs": "iocs/f1a5853a4ff9.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "desc": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "image": "",
+   "date": "2026-12-18T11:24:48+00:00",
+   "iocs": "iocs/f9a8b23a89fb.txt",
+   "ioc_count": 5
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "desc": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
+   "date": "2026-12-18T11:13:35+00:00",
+   "iocs": "iocs/45fe1c412d64.txt",
+   "ioc_count": 7
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "desc": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-18T11:04:15+00:00",
+   "iocs": "iocs/a85023fb2ba9.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "desc": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "image": "",
+   "date": "2026-12-18T10:20:40+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "desc": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+   "image": "",
+   "date": "2026-12-18T09:16:32+00:00",
+   "iocs": "iocs/397dab330672.txt",
+   "ioc_count": 6
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "desc": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on",
+   "image": "",
+   "date": "2026-12-18T09:12:30+00:00",
+   "iocs": "iocs/bf4a88ce8c4e.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "desc": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared fi",
+   "image": "",
+   "date": "2026-12-18T09:06:31+00:00",
+   "iocs": "iocs/dafd30c5f704.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
+   "date": "2026-12-18T08:56:08+00:00",
+   "iocs": "iocs/a7f4d78e53b2.txt",
+   "ioc_count": 27
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "1Password links November security breach to fake job interview",
+   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "desc": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+   "image": "",
+   "date": "2026-12-18T08:13:51+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+   "date": "2026-12-18T06:04:58+00:00",
+   "iocs": "iocs/2bd2e75cb227.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "desc": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escal",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
+   "date": "2026-12-18T06:00:54+00:00",
+   "iocs": "iocs/5a1980c1988f.txt",
+   "ioc_count": 5
+  },
   {
    "source": "The Hacker News",
    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -26,9 +142,9 @@
   },
   {
    "source": "The Hacker News",
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbit",
+   "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to exe",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
    "date": "2026-12-18T05:18:19+00:00",
    "iocs": "iocs/892bd56fb553.txt",
@@ -49,6 +165,30 @@
    "desc": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, you",
    "image": "",
    "date": "2026-12-18T01:04:20+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "desc": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches ",
+   "image": "",
+   "date": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "desc": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "image": "",
+   "date": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+   "desc": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+   "image": "",
+   "date": "2026-12-18T00:00:00+00:00"
   },
   {
    "source": "Socket",
@@ -213,14 +353,6 @@
    "ioc_count": 2
   },
   {
-   "source": "RF The Record",
-   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-   "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-   "desc": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
-   "image": "",
-   "date": "2026-12-17T14:59:00+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -247,22 +379,6 @@
    "desc": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek.",
    "image": "",
    "date": "2026-12-17T14:41:17+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Google agrees to $1 billion fine for requiring AI search for children",
-   "link": "https://therecord.media/google-ai-overview-ftc",
-   "desc": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
-   "image": "",
-   "date": "2026-12-17T14:30:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "link": "https://therecord.media/belarus-silver-fox-china-malware",
-   "desc": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
-   "image": "",
-   "date": "2026-12-17T14:28:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -371,16 +487,6 @@
    "ioc_count": 15
   },
   {
-   "source": "The Hacker News",
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "desc": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg",
-   "date": "2026-12-17T11:30:39+00:00",
-   "iocs": "iocs/5e7d7df14e09.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
@@ -419,50 +525,12 @@
    "ioc_count": 2
   },
   {
-   "source": "The Hacker News",
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg",
-   "date": "2026-12-17T08:47:35+00:00",
-   "iocs": "iocs/13ec58c57b99.txt",
-   "ioc_count": 3
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "desc": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
-   "date": "2026-12-17T08:36:28+00:00",
-   "iocs": "iocs/ed76fc4433e8.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "desc": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
-   "date": "2026-12-17T08:30:11+00:00",
-   "iocs": "iocs/a6e45c30f290.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Dark Reading",
    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
    "desc": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "desc": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-17T05:31:30+00:00"
   },
   {
    "source": "SANS ISC",
@@ -473,16 +541,6 @@
    "date": "2026-12-17T02:55:12+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "desc": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "image": "",
-   "date": "2026-12-17T01:34:34+00:00",
-   "iocs": "iocs/9fa8a75a384e.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Unit 42",
    "title": "The Future of OAuth Threats",
    "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
@@ -491,36 +549,12 @@
    "date": "2026-12-16T23:00:45+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "desc": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "image": "",
-   "date": "2026-12-16T22:32:21+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
    "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
    "desc": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-16T22:23:17+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "desc": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "image": "",
-   "date": "2026-12-16T21:37:40+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "desc": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "image": "",
-   "date": "2026-12-16T20:46:03+00:00"
   },
   {
    "source": "Dark Reading",
@@ -561,34 +595,6 @@
    "desc": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-16T14:46:24+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "desc": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on ",
-   "image": "",
-   "date": "2026-12-16T14:22:28+00:00",
-   "iocs": "iocs/8d4960a1058a.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "desc": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on Security",
-   "image": "",
-   "date": "2026-12-16T13:05:45+00:00",
-   "iocs": "iocs/7756185d9725.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "desc": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWee",
-   "image": "",
-   "date": "2026-12-16T13:00:23+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -734,7 +740,9 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
    "desc": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-14T22:32:08+00:00"
+   "date": "2026-12-14T22:32:08+00:00",
+   "iocs": "iocs/bee3b8a25342.txt",
+   "ioc_count": 1
   },
   {
    "source": "Dark Reading",
