@@ -1,9 +1,45 @@
 {
- "generated": "2026-12-17T20:59:54.007564+00:00",
+ "generated": "2026-12-18T00:24:02.497726+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "Socket",
+   "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
+   "link": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+   "desc": "The emergency release addresses a V8 memory corruption flaw discovered through AI-assisted research, with exposure extending to routine JSON request processing.",
+   "image": "",
+   "date": "2026-12-17T23:34:57+00:00",
+   "iocs": "iocs/90dbd98cb493.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "desc": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-17T22:35:32+00:00"
+  },
+  {
+   "source": "IC3 PSA",
+   "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
+   "link": "https://www.ic3.gov/PSA/2026/PSA261217",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-17T22:00:00+00:00",
+   "iocs": "iocs/6afbbb5ad5c1.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "Dark Reading",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "desc": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-17T21:30:07+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -703,14 +739,6 @@
    "ioc_count": 177
   },
   {
-   "source": "Dark Reading",
-   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-   "desc": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt14f65fa6bf048101/6b1fdf0923e0eaa4f2047740/AI_agents_(1800)_Kiattisak_Lamchan_Alamy.png?width=720&quality=80&disable=upscale",
-   "date": "2026-12-14T15:33:19+00:00"
-  },
-  {
    "source": "Aikido",
    "title": "Introducing Sidequest",
    "link": "https://www.aikido.dev/blog/aikido-sidequest-ai-attacker-decoys",
@@ -769,14 +797,6 @@
    "date": "2026-12-11T22:14:47+00:00",
    "iocs": "iocs/8f068aa8937f.txt",
    "ioc_count": 12
-  },
-  {
-   "source": "Dark Reading",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "desc": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-11T21:13:30+00:00"
   },
   {
    "source": "Unit 42",
@@ -983,14 +1003,6 @@
    "date": "2026-12-07T22:38:58+00:00",
    "iocs": "iocs/1c2c7a43ac8f.txt",
    "ioc_count": 147
-  },
-  {
-   "source": "Socket",
-   "title": "NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays",
-   "link": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
-   "desc": "NuGet adds staged publishing after years of Patch Tuesday delays, introducing new security controls for package releases and CI/CD workflows.",
-   "image": "",
-   "date": "2026-12-07T16:17:48+00:00"
   },
   {
    "source": "IC3 PSA",
@@ -1327,14 +1339,6 @@
    "desc": "Wiz identified threat actors hijacking Google Cloud Platform (GCP) billing accounts via search-ad phishing to fund unauthorized Gemini API usage. By stealing corporate credentials and MFA tokens, attackers gain access, d",
    "image": "https://www.wiz.io/rss_feed_logo.jpg",
    "date": "2026-10-20T00:00:00+00:00"
-  },
-  {
-   "source": "IC3 PSA",
-   "title": "Cyber Threat Actors Use a Variety of Techniques to Target Election and Campaign Officials",
-   "link": "https://www.ic3.gov/PSA/2026/PSA261016",
-   "desc": "",
-   "image": "",
-   "date": "2026-10-16T14:00:00+00:00"
   },
   {
    "source": "Google GTIG",
