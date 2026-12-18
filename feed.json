@@ -1,9 +1,77 @@
 {
- "generated": "2026-12-18T17:45:55.777601+00:00",
+ "generated": "2026-12-18T21:42:50.147514+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "desc": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "image": "",
+   "date": "2026-12-18T21:11:31+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "desc": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "image": "",
+   "date": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "desc": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "image": "",
+   "date": "2026-12-18T19:54:51+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Security by deception is back. Was it ever gone?",
+   "link": "https://www.aikido.dev/blog/deception-technology-history-honeypots",
+   "desc": "Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers. Category: News",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b257e2a84cb1185ebaeb9e5_moth%20deception.jpg",
+   "date": "2026-12-18T18:42:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "desc": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-18T18:38:26+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "link": "https://therecord.media/italy-social-media-ban-children",
+   "desc": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+   "image": "",
+   "date": "2026-12-18T18:32:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+   "date": "2026-12-18T17:45:31+00:00",
+   "iocs": "iocs/0841f86686a7.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
+   "date": "2026-12-18T17:44:35+00:00",
+   "iocs": "iocs/6842dc17ec39.txt",
+   "ioc_count": 16
+  },
   {
    "source": "RF The Record",
    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
@@ -193,14 +261,6 @@
    "date": "2026-12-18T10:20:40+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "desc": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-   "image": "",
-   "date": "2026-12-18T09:17:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
@@ -315,6 +375,14 @@
    "date": "2026-12-18T01:04:20+00:00"
   },
   {
+   "source": "Aikido",
+   "title": "What is a honeypot? How AI honeypots trap AI attackers",
+   "link": "https://www.aikido.dev/blog/what-is-a-honeypot",
+   "desc": "What a honeypot is in cybersecurity, how it compares to honeytokens and canary tokens, and how AI honeypots waste AI attackers' time and tokens. Category: News",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b25719290173639a8e2a5a2_honeypot%20screen1.jpg",
+   "date": "2026-12-18T00:00:00+00:00"
+  },
+  {
    "source": "Socket",
    "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
    "link": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
@@ -327,7 +395,7 @@
   {
    "source": "Dark Reading",
    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
    "desc": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-17T22:55:02+00:00"
@@ -479,16 +547,6 @@
    "ioc_count": 10
   },
   {
-   "source": "The Hacker News",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "desc": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
-   "date": "2026-12-17T14:49:19+00:00",
-   "iocs": "iocs/63680ff5e096.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "SecurityWeek",
    "title": "Redis Development Systems Hacked, Customer Data Exposed",
    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
@@ -507,16 +565,6 @@
    "ioc_count": 1
   },
   {
-   "source": "The Hacker News",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "desc": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
-   "date": "2026-12-17T14:24:20+00:00",
-   "iocs": "iocs/4c187f11e184.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Aikido",
    "title": "PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630)",
    "link": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
@@ -527,22 +575,6 @@
    "ioc_count": 4
   },
   {
-   "source": "BleepingComputer",
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "desc": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-   "image": "",
-   "date": "2026-12-17T13:24:48+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "desc": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-   "image": "",
-   "date": "2026-12-17T12:21:42+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
    "link": "https://isc.sans.edu/diary/rss/33596",
@@ -551,16 +583,6 @@
    "date": "2026-12-17T11:41:08+00:00",
    "iocs": "iocs/7e57918fe9d9.txt",
    "ioc_count": 15
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "desc": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-   "image": "",
-   "date": "2026-12-17T11:19:46+00:00",
-   "iocs": "iocs/16149837b781.txt",
-   "ioc_count": 2
   },
   {
    "source": "Dark Reading",
@@ -709,14 +731,6 @@
    "desc": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta302aa0121ddb5f8/6b21a05ac7db181465d44a01/agenticai_Digineer_Station_shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-15T22:06:45+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "desc": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltedefd4007884d920/6b219c234cf215dc470a677f/Fisherman-ArtistGNDphotography-GettyImages-2215359383.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-15T21:06:58+00:00"
   },
   {
    "source": "Unit 42",
@@ -969,16 +983,6 @@
    "date": "2026-12-09T17:20:00+00:00"
   },
   {
-   "source": "Aikido",
-   "title": "NemesIIS: Actively exploited IIS and ASP.NET RCE, affected versions and how to fix it (CVE-2026-142748)",
-   "link": "https://www.aikido.dev/blog/nemesiis",
-   "desc": "NemesIIS (CVE-2026-142748) is actively exploited. One unauthenticated request runs code on IIS with ASP.NET. See affected versions and how to fix it. Category: Vulnerabilities & Threats",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b18ba0bb4a54ec237bf650b_Node-NemesIIS_Blog_OG.jpg",
-   "date": "2026-12-09T02:09:00+00:00",
-   "iocs": "iocs/63254804f9be.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Krebs on Security",
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
@@ -987,14 +991,6 @@
    "date": "2026-12-09T00:42:14+00:00",
    "iocs": "iocs/33f6785d4735.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "Aikido",
-   "title": "Top software security tools for telecom companies",
-   "link": "https://www.aikido.dev/blog/top-software-security-tools-for-telecom",
-   "desc": "Compare telecom software security tools for SAST, AI pentesting, SCA, cloud security, and API security across complex telecom platforms. Category: DevSec Tools & Comparisons",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6ac7e3fbbf2c331900c15793_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
-   "date": "2026-12-08T22:32:00+00:00"
   },
   {
    "source": "Cisco Talos",
