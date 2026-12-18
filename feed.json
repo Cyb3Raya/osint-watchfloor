@@ -1,9 +1,55 @@
 {
- "generated": "2026-12-18T00:24:02.497726+00:00",
+ "generated": "2026-12-18T05:54:12.938357+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+   "date": "2026-12-18T05:21:43+00:00",
+   "iocs": "iocs/c2b894121577.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "The Hacker News",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "desc": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-1",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+   "date": "2026-12-18T05:21:26+00:00",
+   "iocs": "iocs/725df4eb37f7.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbit",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+   "date": "2026-12-18T05:18:19+00:00",
+   "iocs": "iocs/892bd56fb553.txt",
+   "ioc_count": 7
+  },
+  {
+   "source": "SANS ISC",
+   "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+   "link": "https://isc.sans.edu/diary/rss/33640",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-18T03:05:10+00:00"
+  },
+  {
+   "source": "SANS ISC",
+   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "link": "https://isc.sans.edu/diary/rss/33636",
+   "desc": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, you",
+   "image": "",
+   "date": "2026-12-18T01:04:20+00:00"
+  },
   {
    "source": "Socket",
    "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
@@ -403,26 +449,6 @@
    "ioc_count": 1
   },
   {
-   "source": "The Hacker News",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
-   "date": "2026-12-17T08:01:26+00:00",
-   "iocs": "iocs/02cc7869213c.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
-   "date": "2026-12-17T07:14:15+00:00",
-   "iocs": "iocs/708f0d816b50.txt",
-   "ioc_count": 4
-  },
-  {
    "source": "Dark Reading",
    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
@@ -437,16 +463,6 @@
    "desc": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
    "image": "",
    "date": "2026-12-17T05:31:30+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
-   "date": "2026-12-17T05:16:22+00:00",
-   "iocs": "iocs/3f6148b68b3b.txt",
-   "ioc_count": 13
   },
   {
    "source": "SANS ISC",
@@ -755,22 +771,6 @@
    "date": "2026-12-14T06:30:32+00:00",
    "iocs": "iocs/85142a94921e.txt",
    "ioc_count": 3
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-   "link": "https://isc.sans.edu/diary/rss/33620",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-14T02:00:02+00:00"
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-   "link": "https://isc.sans.edu/diary/rss/33618",
-   "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is ",
-   "image": "",
-   "date": "2026-12-13T15:02:32+00:00"
   },
   {
    "source": "Aikido",
