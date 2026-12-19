@@ -1,9 +1,25 @@
 {
- "generated": "2026-12-18T21:42:50.147514+00:00",
+ "generated": "2026-12-19T01:03:42.050244+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "desc": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "image": "",
+   "date": "2026-12-18T22:41:27+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-18T21:36:22+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "FreshBooks takes accounting platform offline after security threat",
@@ -555,16 +571,6 @@
    "date": "2026-12-17T14:41:17+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "desc": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "image": "",
-   "date": "2026-12-17T14:27:54+00:00",
-   "iocs": "iocs/c88985c255f7.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "Aikido",
    "title": "PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630)",
    "link": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
@@ -723,14 +729,6 @@
    "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-15T22:23:42+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "desc": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta302aa0121ddb5f8/6b21a05ac7db181465d44a01/agenticai_Digineer_Station_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-15T22:06:45+00:00"
   },
   {
    "source": "Unit 42",
