@@ -1,9 +1,37 @@
 {
- "generated": "2026-12-19T12:45:43.597069+00:00",
+ "generated": "2026-12-19T17:29:41.442330+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "desc": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
+   "image": "",
+   "date": "2026-12-19T15:26:32+00:00",
+   "iocs": "iocs/69409391dcca.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "image": "",
+   "date": "2026-12-19T15:17:34+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "desc": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWee",
+   "image": "",
+   "date": "2026-12-19T12:58:06+00:00",
+   "iocs": "iocs/55f28be5cb2b.txt",
+   "ioc_count": 3
+  },
   {
    "source": "SecurityWeek",
    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
@@ -517,16 +545,6 @@
    "ioc_count": 9
   },
   {
-   "source": "SecurityWeek",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "desc": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on ",
-   "image": "",
-   "date": "2026-12-17T18:35:51+00:00",
-   "iocs": "iocs/a8e86eb52820.txt",
-   "ioc_count": 5
-  },
-  {
    "source": "BleepingComputer",
    "title": "Germany sends Android device alerts to Keenadu malware victims",
    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
@@ -550,24 +568,6 @@
    "image": "",
    "date": "2026-12-17T16:38:25+00:00",
    "iocs": "iocs/53ccede5130c.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "desc": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-   "image": "",
-   "date": "2026-12-17T15:29:51+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "desc": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comp",
-   "image": "",
-   "date": "2026-12-17T15:01:11+00:00",
-   "iocs": "iocs/ca265c59c926.txt",
    "ioc_count": 2
   },
   {
