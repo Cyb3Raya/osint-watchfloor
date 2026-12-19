@@ -1,9 +1,47 @@
 {
- "generated": "2026-12-19T06:28:51.441658+00:00",
+ "generated": "2026-12-19T12:45:43.597069+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "desc": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWee",
+   "image": "",
+   "date": "2026-12-19T12:24:27+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "desc": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+   "date": "2026-12-19T07:23:54+00:00",
+   "iocs": "iocs/237f9ceaedca.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "desc": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+   "date": "2026-12-19T06:57:04+00:00",
+   "iocs": "iocs/492f9b46b46e.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+   "date": "2026-12-19T06:49:06+00:00",
+   "iocs": "iocs/712f9ddd456c.txt",
+   "ioc_count": 8
+  },
   {
    "source": "BleepingComputer",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -461,16 +499,6 @@
    "ioc_count": 4
   },
   {
-   "source": "The Hacker News",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "desc": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
-   "date": "2026-12-17T19:48:21+00:00",
-   "iocs": "iocs/af1fcb95c075.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "BleepingComputer",
    "title": "Redis suffers security breach exposing customer database backups",
    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
@@ -486,16 +514,6 @@
    "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_source-2.jpg",
    "date": "2026-12-17T19:00:00+00:00",
    "iocs": "iocs/e8bd42d86fca.txt",
-   "ioc_count": 9
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "desc": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
-   "date": "2026-12-17T18:55:47+00:00",
-   "iocs": "iocs/1a4b4bb3f56f.txt",
    "ioc_count": 9
   },
   {
@@ -551,24 +569,6 @@
    "date": "2026-12-17T15:01:11+00:00",
    "iocs": "iocs/ca265c59c926.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "desc": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
-   "date": "2026-12-17T14:55:00+00:00",
-   "iocs": "iocs/c833047ec987.txt",
-   "ioc_count": 10
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "desc": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-17T14:41:17+00:00"
   },
   {
    "source": "Aikido",
