@@ -1,9 +1,33 @@
 {
- "generated": "2026-12-20T15:07:27.659550+00:00",
+ "generated": "2026-12-20T19:24:49.400394+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "RF The Record",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "desc": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+   "image": "",
+   "date": "2026-12-20T16:43:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "desc": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+   "image": "",
+   "date": "2026-12-20T16:22:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "desc": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "image": "",
+   "date": "2026-12-20T15:26:44+00:00"
+  },
   {
    "source": "SecurityWeek",
    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
@@ -111,6 +135,14 @@
    "desc": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
    "image": "",
    "date": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "desc": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-18T20:11:56+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -237,14 +269,6 @@
    "date": "2026-12-18T14:31:09+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "desc": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously insta",
-   "image": "",
-   "date": "2026-12-18T14:20:00+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
    "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
@@ -297,14 +321,6 @@
    "date": "2026-12-18T11:37:38+00:00",
    "iocs": "iocs/f2b31041d236.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "RF The Record",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "desc": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches ",
-   "image": "",
-   "date": "2026-12-18T11:26:00+00:00"
   },
   {
    "source": "The Hacker News",
@@ -563,16 +579,6 @@
    "date": "2026-12-17T16:56:19+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "desc": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "image": "",
-   "date": "2026-12-17T16:38:25+00:00",
-   "iocs": "iocs/53ccede5130c.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Aikido",
    "title": "PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630)",
    "link": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
@@ -723,14 +729,6 @@
    "desc": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf1ede1adc7f514f3/6b21b0c0372e782b583136ea/spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-15T22:27:20+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "desc": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-15T22:23:42+00:00"
   },
   {
    "source": "Unit 42",
