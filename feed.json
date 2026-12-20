@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:30:18.590422+00:00",
+ "generated": "2026-12-20T02:21:34.447802+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -124,7 +124,9 @@
    "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
    "desc": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-18T18:38:26+00:00"
+   "date": "2026-12-18T18:38:26+00:00",
+   "iocs": "iocs/d7cddb018c40.txt",
+   "ioc_count": 2
   },
   {
    "source": "RF The Record",
