@@ -1,9 +1,239 @@
 {
- "generated": "2026-12-21T08:34:34.885280+00:00",
+ "generated": "2026-12-21T18:12:06.305558+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "desc": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeare",
+   "image": "",
+   "date": "2026-12-21T16:59:49+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "link": "https://therecord.media/quest-cyberattack-data-sec",
+   "desc": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+   "image": "",
+   "date": "2026-12-21T16:15:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "desc": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+   "image": "",
+   "date": "2026-12-21T16:01:21+00:00",
+   "iocs": "iocs/70e7cc9552d3.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "Dark Reading",
+   "title": "How SelectQuote Turned Compliance Into Better Access Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+   "desc": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1db328306159ad8d/6b1b1bb1a1c916cced0cd3f8/access_Andrey_Popov_shutterstok.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-21T15:27:39+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "desc": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+   "image": "",
+   "date": "2026-12-21T15:26:55+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "desc": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassu",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg",
+   "date": "2026-12-21T15:10:41+00:00",
+   "iocs": "iocs/d25667245801.txt",
+   "ioc_count": 103
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "desc": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations ca",
+   "image": "",
+   "date": "2026-12-21T15:01:11+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "desc": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+   "image": "",
+   "date": "2026-12-21T15:00:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "America's Cybersecurity Wake-Up Call",
+   "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+   "desc": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-21T14:00:24+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "desc": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026:",
+   "image": "",
+   "date": "2026-12-21T14:00:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "desc": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on S",
+   "image": "",
+   "date": "2026-12-21T13:45:35+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "desc": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+   "image": "",
+   "date": "2026-12-21T13:15:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "desc": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-21T13:10:55+00:00",
+   "iocs": "iocs/0dc23d2afb0c.txt",
+   "ioc_count": 5
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "desc": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account",
+   "image": "",
+   "date": "2026-12-21T12:56:24+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg",
+   "date": "2026-12-21T12:29:54+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg",
+   "date": "2026-12-21T12:21:36+00:00",
+   "iocs": "iocs/bf4cbc5b8cc4.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "SANS ISC",
+   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+   "link": "https://isc.sans.edu/diary/rss/33644",
+   "desc": "&#x5b;This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
+   "image": "",
+   "date": "2026-12-21T12:07:47+00:00",
+   "iocs": "iocs/7d78099d88e3.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "European railway operator Eurostar discloses data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "desc": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+   "image": "",
+   "date": "2026-12-21T11:38:02+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+   "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+   "desc": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+   "image": "",
+   "date": "2026-12-21T11:30:35+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBr",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg",
+   "date": "2026-12-21T11:30:25+00:00",
+   "iocs": "iocs/295a25a62ac8.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg",
+   "date": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "desc": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities ap",
+   "image": "",
+   "date": "2026-12-21T11:17:50+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+   "desc": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+   "image": "",
+   "date": "2026-12-21T11:14:11+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+   "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+   "desc": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+   "image": "",
+   "date": "2026-12-21T11:05:15+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "desc": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-21T10:40:10+00:00",
+   "iocs": "iocs/b833a6174019.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "desc": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on Securit",
+   "image": "",
+   "date": "2026-12-21T09:50:31+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "desc": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations a",
+   "image": "",
+   "date": "2026-12-21T08:37:18+00:00"
+  },
   {
    "source": "SecurityWeek",
    "title": "Konami Data Breach May Affect 2.2 Million Records",
@@ -91,24 +321,6 @@
    "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "image": "",
    "date": "2026-12-19T15:17:34+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "desc": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWee",
-   "image": "",
-   "date": "2026-12-19T12:58:06+00:00",
-   "iocs": "iocs/55f28be5cb2b.txt",
-   "ioc_count": 3
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "desc": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWee",
-   "image": "",
-   "date": "2026-12-19T12:24:27+00:00"
   },
   {
    "source": "The Hacker News",
@@ -207,14 +419,6 @@
    "ioc_count": 2
   },
   {
-   "source": "RF The Record",
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "link": "https://therecord.media/italy-social-media-ban-children",
-   "desc": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-   "image": "",
-   "date": "2026-12-18T18:32:00+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -233,24 +437,6 @@
    "date": "2026-12-18T17:44:35+00:00",
    "iocs": "iocs/6842dc17ec39.txt",
    "ioc_count": 16
-  },
-  {
-   "source": "RF The Record",
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "desc": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2",
-   "image": "",
-   "date": "2026-12-18T15:22:00+00:00",
-   "iocs": "iocs/dac1308081e2.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "RF The Record",
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "desc": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
-   "image": "",
-   "date": "2026-12-18T15:21:00+00:00"
   },
   {
    "source": "Unit 42",
@@ -287,46 +473,12 @@
    "date": "2026-12-18T14:54:26+00:00"
   },
   {
-   "source": "SecurityWeek",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "desc": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google&#8217;s",
-   "image": "",
-   "date": "2026-12-18T14:36:17+00:00",
-   "iocs": "iocs/383953c94418.txt",
-   "ioc_count": 3
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "desc": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on Security",
-   "image": "",
-   "date": "2026-12-18T14:31:09+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
    "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
    "desc": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-18T14:00:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "desc": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-18T12:53:57+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "desc": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following R",
-   "image": "",
-   "date": "2026-12-18T12:20:42+00:00"
   },
   {
    "source": "The Hacker News",
@@ -337,16 +489,6 @@
    "date": "2026-12-18T12:02:23+00:00",
    "iocs": "iocs/cc0805a8f1cf.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "desc": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared firs",
-   "image": "",
-   "date": "2026-12-18T11:41:57+00:00",
-   "iocs": "iocs/f1a5853a4ff9.txt",
-   "ioc_count": 3
   },
   {
    "source": "The Hacker News",
@@ -387,92 +529,6 @@
    "date": "2026-12-18T11:13:35+00:00",
    "iocs": "iocs/45fe1c412d64.txt",
    "ioc_count": 7
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "desc": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-18T11:04:15+00:00",
-   "iocs": "iocs/a85023fb2ba9.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "desc": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "image": "",
-   "date": "2026-12-18T10:20:40+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "desc": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-   "image": "",
-   "date": "2026-12-18T09:16:32+00:00",
-   "iocs": "iocs/397dab330672.txt",
-   "ioc_count": 6
-  },
-  {
-   "source": "The Hacker News",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
-   "date": "2026-12-18T08:56:08+00:00",
-   "iocs": "iocs/a7f4d78e53b2.txt",
-   "ioc_count": 27
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "1Password links November security breach to fake job interview",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "desc": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-   "image": "",
-   "date": "2026-12-18T08:13:51+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
-   "date": "2026-12-18T06:04:58+00:00",
-   "iocs": "iocs/2bd2e75cb227.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "desc": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escal",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
-   "date": "2026-12-18T06:00:54+00:00",
-   "iocs": "iocs/5a1980c1988f.txt",
-   "ioc_count": 5
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
-   "date": "2026-12-18T05:21:43+00:00",
-   "iocs": "iocs/c2b894121577.txt",
-   "ioc_count": 4
-  },
-  {
-   "source": "The Hacker News",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "desc": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-1",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
-   "date": "2026-12-18T05:21:26+00:00",
-   "iocs": "iocs/725df4eb37f7.txt",
-   "ioc_count": 2
   },
   {
    "source": "SANS ISC",
@@ -543,14 +599,6 @@
    "date": "2026-12-17T21:30:07+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "desc": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "image": "",
-   "date": "2026-12-17T20:19:23+00:00"
-  },
-  {
    "source": "Aikido",
    "title": "Critical Node.js JSON.parse() RCE (CVE-2026-143945)",
    "link": "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945",
@@ -559,14 +607,6 @@
    "date": "2026-12-17T20:10:00+00:00",
    "iocs": "iocs/530ae634379e.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "desc": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "image": "",
-   "date": "2026-12-17T19:24:00+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -639,14 +679,6 @@
    "date": "2026-12-16T22:23:17+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-   "desc": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-16T20:38:20+00:00"
-  },
-  {
    "source": "Socket",
    "title": "Rhys Arkins Joins Socket as Head of Product, Autonomous Remediation",
    "link": "https://socket.dev/blog/rhys-arkins-joins-socket?utm_medium=feed",
@@ -655,28 +687,12 @@
    "date": "2026-12-16T18:18:14+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "desc": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-16T15:48:55+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
    "link": "https://isc.sans.edu/diary/rss/33632",
    "desc": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said ye",
    "image": "",
    "date": "2026-12-16T15:38:20+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "desc": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-16T14:46:24+00:00"
   },
   {
    "source": "Cisco Talos",
@@ -715,28 +731,12 @@
    "ioc_count": 1
   },
   {
-   "source": "Dark Reading",
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "desc": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-16T01:00:00+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
    "link": "https://isc.sans.edu/diary/rss/33628",
    "desc": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
    "image": "",
    "date": "2026-12-16T00:11:40+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "desc": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf1ede1adc7f514f3/6b21b0c0372e782b583136ea/spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-15T22:27:20+00:00"
   },
   {
    "source": "Unit 42",
@@ -767,14 +767,6 @@
    "date": "2026-12-15T13:10:28+00:00",
    "iocs": "iocs/4b10381f5a44.txt",
    "ioc_count": 10
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33624",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-15T02:00:03+00:00"
   },
   {
    "source": "Unit 42",
