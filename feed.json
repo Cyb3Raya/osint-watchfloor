@@ -1,9 +1,189 @@
 {
- "generated": "2026-12-22T07:23:16.807806+00:00",
+ "generated": "2026-12-22T15:17:48.260243+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Game Over: Continue?",
+   "link": "https://www.securityweek.com/game-over-continue/",
+   "desc": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-22T14:30:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "link": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "desc": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+   "image": "",
+   "date": "2026-12-22T14:15:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "desc": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared",
+   "image": "",
+   "date": "2026-12-22T13:47:29+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "desc": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors,",
+   "image": "",
+   "date": "2026-12-22T13:33:46+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "desc": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-22T12:26:58+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "link": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "desc": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of",
+   "image": "",
+   "date": "2026-12-22T12:19:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "desc": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared fi",
+   "image": "",
+   "date": "2026-12-22T12:18:55+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "desc": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+   "image": "",
+   "date": "2026-12-22T12:17:34+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "desc": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg",
+   "date": "2026-12-22T12:01:04+00:00",
+   "iocs": "iocs/333b82c64546.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "desc": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg",
+   "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+   "link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+   "desc": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the",
+   "image": "",
+   "date": "2026-12-22T11:55:00+00:00",
+   "iocs": "iocs/4f951f41fa79.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "desc": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France app",
+   "image": "",
+   "date": "2026-12-22T11:52:33+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "desc": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+   "image": "",
+   "date": "2026-12-22T11:11:31+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "desc": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense appe",
+   "image": "",
+   "date": "2026-12-22T10:50:26+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "desc": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "image": "",
+   "date": "2026-12-22T10:05:05+00:00",
+   "iocs": "iocs/274032c4af2c.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "desc": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first",
+   "image": "",
+   "date": "2026-12-22T09:44:41+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+   "link": "https://www.aikido.dev/blog/pymilvus-compromised",
+   "desc": "pymilvus 3.0.6, the official Milvus Python SDK, shipped a credential stealer via its own release pipeline. What happened, why it failed, and the IOCs. Category: Vulnerabilities & Threats",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b2a40ab813179a979d3a3d4_Anthropic_Feature.jpg",
+   "date": "2026-12-22T09:19:00+00:00",
+   "iocs": "iocs/de1dae7d9b24.txt",
+   "ioc_count": 11
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "desc": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+   "image": "",
+   "date": "2026-12-22T09:01:11+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+   "link": "https://socket.dev/blog/pymilvus-compromise?utm_medium=feed",
+   "desc": "A malicious release of the popular Python SDK for the Milvus vector database attempts to harvest sensitive credentials and environment variables upon import.",
+   "image": "",
+   "date": "2026-12-22T08:57:00+00:00",
+   "iocs": "iocs/23772324bb60.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "The Hacker News",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "desc": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+   "date": "2026-12-22T08:51:20+00:00",
+   "iocs": "iocs/5afb29413c9a.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
+   "date": "2026-12-22T07:33:08+00:00"
+  },
   {
    "source": "SecurityWeek",
    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
@@ -59,6 +239,14 @@
    "desc": "",
    "image": "",
    "date": "2026-12-22T02:00:02+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "desc": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-21T23:18:38+00:00"
   },
   {
    "source": "Krebs on Security",
@@ -221,54 +409,12 @@
    "date": "2026-12-21T15:01:11+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-   "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-   "desc": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
-   "image": "",
-   "date": "2026-12-21T15:00:00+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "America's Cybersecurity Wake-Up Call",
    "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
    "desc": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-21T14:00:24+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "2026: The Year Cybersecurity Changed Speed",
-   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-   "desc": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026:",
-   "image": "",
-   "date": "2026-12-21T14:00:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-   "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-   "desc": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on S",
-   "image": "",
-   "date": "2026-12-21T13:45:35+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-   "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
-   "desc": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
-   "image": "",
-   "date": "2026-12-21T13:15:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-   "desc": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-21T13:10:55+00:00",
-   "iocs": "iocs/0dc23d2afb0c.txt",
-   "ioc_count": 5
   },
   {
    "source": "BleepingComputer",
@@ -333,22 +479,6 @@
    "ioc_count": 4
   },
   {
-   "source": "The Hacker News",
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg",
-   "date": "2026-12-21T11:30:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-   "desc": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities ap",
-   "image": "",
-   "date": "2026-12-21T11:17:50+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
    "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
@@ -363,50 +493,6 @@
    "desc": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
    "image": "",
    "date": "2026-12-21T11:05:15+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "desc": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-21T10:40:10+00:00",
-   "iocs": "iocs/b833a6174019.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-   "desc": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on Securit",
-   "image": "",
-   "date": "2026-12-21T09:50:31+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-   "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "desc": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations a",
-   "image": "",
-   "date": "2026-12-21T08:37:18+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Konami Data Breach May Affect 2.2 Million Records",
-   "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-   "desc": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-21T08:26:35+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "desc": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting develo",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg",
-   "date": "2026-12-21T07:27:23+00:00",
-   "iocs": "iocs/7a9ba1d8f335.txt",
-   "ioc_count": 8
   },
   {
    "source": "BleepingComputer",
@@ -427,14 +513,6 @@
    "date": "2026-12-21T02:05:17+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Senate approves FISA renewal, sending it to Trump",
-   "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-   "desc": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
-   "image": "",
-   "date": "2026-12-20T16:43:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -453,64 +531,12 @@
    "ioc_count": 1
   },
   {
-   "source": "BleepingComputer",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-   "image": "",
-   "date": "2026-12-19T15:17:34+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "desc": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
-   "date": "2026-12-19T07:23:54+00:00",
-   "iocs": "iocs/237f9ceaedca.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "desc": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
-   "date": "2026-12-19T06:57:04+00:00",
-   "iocs": "iocs/492f9b46b46e.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "desc": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "image": "",
-   "date": "2026-12-18T22:41:27+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
    "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-18T21:36:22+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "desc": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "image": "",
-   "date": "2026-12-18T21:11:31+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "desc": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-   "image": "",
-   "date": "2026-12-18T20:12:09+00:00"
   },
   {
    "source": "Dark Reading",
@@ -631,14 +657,6 @@
    "date": "2026-12-17T22:00:00+00:00",
    "iocs": "iocs/6afbbb5ad5c1.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "Dark Reading",
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-   "desc": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-17T21:30:07+00:00"
   },
   {
    "source": "Aikido",
@@ -961,22 +979,6 @@
    "desc": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Lands",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Myth-Busting_Category_1505x922-1.jpg",
    "date": "2026-12-09T17:40:58+00:00"
-  },
-  {
-   "source": "Socket",
-   "title": "npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",
-   "link": "https://socket.dev/blog/npm-batch-approval?utm_medium=feed",
-   "desc": "Babel and thi.ng maintainers report release problems with npm's new batch approval workflow, raising concerns about package limits and non-atomic publishing.",
-   "image": "",
-   "date": "2026-12-09T17:40:49+00:00"
-  },
-  {
-   "source": "Aikido",
-   "title": "How to tell which supply chain attacks you need to worry about",
-   "link": "https://www.aikido.dev/blog/malware-alert-fatigue-triage-supply-chain-prioritize",
-   "desc": "Triage supply chain attack news fast. Check whether you installed the package and whether it ran before you spend an evening on the write-up. Category: News",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b198d132bdf1e72f44d69d4_Malware_Attention_Feature.png",
-   "date": "2026-12-09T17:20:00+00:00"
   },
   {
    "source": "Krebs on Security",
