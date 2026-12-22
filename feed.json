@@ -1,9 +1,117 @@
 {
- "generated": "2026-12-22T15:17:48.260243+00:00",
+ "generated": "2026-12-22T20:54:19.473329+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "desc": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-22T19:22:06+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "desc": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, a",
+   "image": "",
+   "date": "2026-12-22T18:51:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "desc": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "image": "",
+   "date": "2026-12-22T18:50:58+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "desc": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+   "image": "",
+   "date": "2026-12-22T18:14:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+   "date": "2026-12-22T17:42:41+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "link": "https://therecord.media/uk-labor-party-data-breach",
+   "desc": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+   "image": "",
+   "date": "2026-12-22T17:39:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+   "date": "2026-12-22T17:31:20+00:00",
+   "iocs": "iocs/4ec7d1bac5d1.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "desc": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWee",
+   "image": "",
+   "date": "2026-12-22T16:33:51+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "desc": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
+   "image": "",
+   "date": "2026-12-22T16:32:08+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "desc": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+   "image": "",
+   "date": "2026-12-22T16:20:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "desc": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "image": "",
+   "date": "2026-12-22T15:36:47+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "desc": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+   "image": "",
+   "date": "2026-12-22T15:30:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFr",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
+   "date": "2026-12-22T14:53:38+00:00",
+   "iocs": "iocs/cff8b466aade.txt",
+   "ioc_count": 1
+  },
   {
    "source": "SecurityWeek",
    "title": "Game Over: Continue?",
@@ -11,14 +119,6 @@
    "desc": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
    "image": "",
    "date": "2026-12-22T14:30:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
-   "link": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-   "desc": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
-   "image": "",
-   "date": "2026-12-22T14:15:00+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -43,14 +143,6 @@
    "desc": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
    "image": "",
    "date": "2026-12-22T12:26:58+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "AI agents used in hacking campaign targeting US, European defense industries",
-   "link": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-   "desc": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of",
-   "image": "",
-   "date": "2026-12-22T12:19:00+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -85,16 +177,6 @@
    "desc": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg",
    "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-   "link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-   "desc": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the",
-   "image": "",
-   "date": "2026-12-22T11:55:00+00:00",
-   "iocs": "iocs/4f951f41fa79.txt",
-   "ioc_count": 1
   },
   {
    "source": "SecurityWeek",
@@ -242,9 +324,9 @@
   },
   {
    "source": "Dark Reading",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "desc": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "desc": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-21T23:18:38+00:00"
   },
@@ -279,14 +361,6 @@
    "desc": "A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-21T21:48:37+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-   "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-   "desc": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
-   "image": "",
-   "date": "2026-12-21T21:20:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -349,22 +423,6 @@
    "ioc_count": 2
   },
   {
-   "source": "SecurityWeek",
-   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-   "desc": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeare",
-   "image": "",
-   "date": "2026-12-21T16:59:49+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-   "link": "https://therecord.media/quest-cyberattack-data-sec",
-   "desc": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-   "image": "",
-   "date": "2026-12-21T16:15:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "LastPass warns of new phishing attacks targeting master passwords",
    "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
@@ -425,24 +483,6 @@
    "date": "2026-12-21T12:56:24+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg",
-   "date": "2026-12-21T12:29:54+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg",
-   "date": "2026-12-21T12:21:36+00:00",
-   "iocs": "iocs/bf4cbc5b8cc4.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "SANS ISC",
    "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
    "link": "https://isc.sans.edu/diary/rss/33644",
@@ -469,16 +509,6 @@
    "date": "2026-12-21T11:30:35+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBr",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg",
-   "date": "2026-12-21T11:30:25+00:00",
-   "iocs": "iocs/295a25a62ac8.txt",
-   "ioc_count": 4
-  },
-  {
    "source": "Dark Reading",
    "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
    "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
@@ -495,40 +525,12 @@
    "date": "2026-12-21T11:05:15+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "desc": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or ",
-   "image": "",
-   "date": "2026-12-21T03:53:54+00:00",
-   "iocs": "iocs/3caf7667a010.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "SANS ISC",
    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
    "link": "https://isc.sans.edu/diary/rss/33642",
    "desc": "",
    "image": "",
    "date": "2026-12-21T02:05:17+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "desc": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-   "image": "",
-   "date": "2026-12-20T15:26:44+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "desc": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
-   "image": "",
-   "date": "2026-12-19T15:26:32+00:00",
-   "iocs": "iocs/69409391dcca.txt",
-   "ioc_count": 1
   },
   {
    "source": "Dark Reading",
@@ -639,14 +641,6 @@
    "desc": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-17T22:55:02+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-   "desc": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-17T22:35:32+00:00"
   },
   {
    "source": "IC3 PSA",
