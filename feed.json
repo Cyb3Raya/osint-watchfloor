@@ -1,9 +1,53 @@
 {
- "generated": "2026-12-22T20:54:19.473329+00:00",
+ "generated": "2026-12-23T01:07:55.108682+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "Unit 42",
+   "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   "desc": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Listicle_Category_1505x922-1.jpg",
+   "date": "2026-12-22T23:00:48+00:00",
+   "iocs": "iocs/a4f27b69839e.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "desc": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "image": "",
+   "date": "2026-12-22T22:32:06+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "desc": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-22T22:27:55+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "desc": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "image": "",
+   "date": "2026-12-22T21:25:12+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "Unauthenticated remote code execution in self-hosted eve, Vercel’s AI agent framework",
+   "link": "https://www.aikido.dev/blog/vercel-eve-rce-vulnerability",
+   "desc": "Self-hosted eve 0.7.0 to 0.82.0 lets unauthenticated attackers forge workflow messages that can lead to RCE. See who is affected and how to fix it. Category: Vulnerabilities & Threats",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b2ae1ceeae41b5c0d0e7f4f_vercel_Feature.jpg",
+   "date": "2026-12-22T20:47:00+00:00",
+   "iocs": "iocs/758e7b0a8c2a.txt",
+   "ioc_count": 4
+  },
   {
    "source": "Dark Reading",
    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
@@ -475,14 +519,6 @@
    "date": "2026-12-21T14:00:24+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "desc": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account",
-   "image": "",
-   "date": "2026-12-21T12:56:24+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
    "link": "https://isc.sans.edu/diary/rss/33644",
@@ -491,14 +527,6 @@
    "date": "2026-12-21T12:07:47+00:00",
    "iocs": "iocs/7d78099d88e3.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "European railway operator Eurostar discloses data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "desc": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-   "image": "",
-   "date": "2026-12-21T11:38:02+00:00"
   },
   {
    "source": "Dark Reading",
@@ -633,14 +661,6 @@
    "date": "2026-12-17T23:34:57+00:00",
    "iocs": "iocs/90dbd98cb493.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "Dark Reading",
-   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-   "desc": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-17T22:55:02+00:00"
   },
   {
    "source": "IC3 PSA",
@@ -957,16 +977,6 @@
    "date": "2026-12-09T22:39:00+00:00"
   },
   {
-   "source": "Aikido",
-   "title": "HashiCorp suspends HCP Terraform after finding unauthorized access",
-   "link": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access",
-   "desc": "HashiCorp suspended HCP Terraform after finding unauthorized access. Learn what HashiCorp has confirmed and how HCP Terraform users can get ready to rotate credentials. Category: Vulnerabilities & Threats",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b199f692b5c16954d091724_hashicorp.png",
-   "date": "2026-12-09T18:36:00+00:00",
-   "iocs": "iocs/6e3e82a681a7.txt",
-   "ioc_count": 5
-  },
-  {
    "source": "Unit 42",
    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
    "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
@@ -1121,16 +1131,6 @@
    "date": "2026-11-25T19:00:00+00:00",
    "iocs": "iocs/c04cae8932d9.txt",
    "ioc_count": 5
-  },
-  {
-   "source": "Unit 42",
-   "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-   "link": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-   "desc": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first ",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/05_Opinion_Category_1505x922.jpg",
-   "date": "2026-11-25T15:00:09+00:00",
-   "iocs": "iocs/191a79620025.txt",
-   "ioc_count": 1
   },
   {
    "source": "Cisco Talos",
