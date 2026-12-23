@@ -1,9 +1,137 @@
 {
- "generated": "2026-12-23T15:11:56.582407+00:00",
+ "generated": "2026-12-23T20:46:52.336815+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "desc": "",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
+   "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "desc": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "image": "",
+   "date": "2026-12-23T20:19:22+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "desc": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-23T20:00:16+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "desc": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "image": "",
+   "date": "2026-12-23T20:00:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "desc": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
+   "date": "2026-12-23T19:36:16+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "desc": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "image": "",
+   "date": "2026-12-23T18:33:14+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "6 Malicious Chrome Extensions Pose as Rust Game Companions to Steal Steam Sessions",
+   "link": "https://socket.dev/blog/rust-steam-chrome-extensions?utm_medium=feed",
+   "desc": "A malicious Chrome extension campaign targets Rust’s thriving skin economy, stealing Steam session cookies and tricking players into fraudulent trades.",
+   "image": "",
+   "date": "2026-12-23T18:30:17+00:00",
+   "iocs": "iocs/3f5b61c2a46c.txt",
+   "ioc_count": 71
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "desc": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "image": "",
+   "date": "2026-12-23T17:40:49+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "desc": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-23T17:05:31+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "desc": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
+   "date": "2026-12-23T16:50:51+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "desc": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "image": "",
+   "date": "2026-12-23T16:30:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "desc": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
+   "date": "2026-12-23T16:09:00+00:00",
+   "iocs": "iocs/a4d4fba3af4d.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "desc": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
+   "date": "2026-12-23T15:43:25+00:00",
+   "iocs": "iocs/4664bbacdfcd.txt",
+   "ioc_count": 5
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "desc": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
+   "date": "2026-12-23T15:29:06+00:00",
+   "iocs": "iocs/793a4f6dfdb4.txt",
+   "ioc_count": 11
+  },
+  {
+   "source": "RF The Record",
+   "title": "Suspected scam compound boss extradited to US from Japan",
+   "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+   "desc": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+   "image": "",
+   "date": "2026-12-23T15:20:00+00:00"
+  },
   {
    "source": "BleepingComputer",
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -273,28 +401,12 @@
    "date": "2026-12-22T18:50:58+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-   "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-   "desc": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
-   "image": "",
-   "date": "2026-12-22T18:14:00+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
    "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
    "date": "2026-12-22T17:42:41+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-   "link": "https://therecord.media/uk-labor-party-data-breach",
-   "desc": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
-   "image": "",
-   "date": "2026-12-22T17:39:00+00:00"
   },
   {
    "source": "The Hacker News",
@@ -323,30 +435,12 @@
    "date": "2026-12-22T16:32:08+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-   "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-   "desc": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
-   "image": "",
-   "date": "2026-12-22T16:20:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
    "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
    "desc": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
    "image": "",
    "date": "2026-12-22T15:36:47+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFr",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
-   "date": "2026-12-22T14:53:38+00:00",
-   "iocs": "iocs/cff8b466aade.txt",
-   "ioc_count": 1
   },
   {
    "source": "SecurityWeek",
@@ -389,40 +483,12 @@
    "date": "2026-12-22T12:17:34+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "desc": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg",
-   "date": "2026-12-22T12:01:04+00:00",
-   "iocs": "iocs/333b82c64546.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "desc": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg",
-   "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
    "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
    "desc": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
    "image": "",
    "date": "2026-12-22T11:11:31+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "desc": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-   "image": "",
-   "date": "2026-12-22T10:05:05+00:00",
-   "iocs": "iocs/274032c4af2c.txt",
-   "ioc_count": 4
   },
   {
    "source": "Aikido",
@@ -435,14 +501,6 @@
    "ioc_count": 11
   },
   {
-   "source": "BleepingComputer",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "desc": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-   "image": "",
-   "date": "2026-12-22T09:01:11+00:00"
-  },
-  {
    "source": "Socket",
    "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
    "link": "https://socket.dev/blog/pymilvus-compromise?utm_medium=feed",
@@ -451,24 +509,6 @@
    "date": "2026-12-22T08:57:00+00:00",
    "iocs": "iocs/23772324bb60.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "The Hacker News",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "desc": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
-   "date": "2026-12-22T08:51:20+00:00",
-   "iocs": "iocs/5afb29413c9a.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "The Hacker News",
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
-   "date": "2026-12-22T07:33:08+00:00"
   },
   {
    "source": "SANS ISC",
@@ -503,14 +543,6 @@
    "desc": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o",
    "image": "",
    "date": "2026-12-21T23:05:56+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "desc": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-   "image": "",
-   "date": "2026-12-21T23:00:16+00:00"
   },
   {
    "source": "Unit 42",
@@ -603,30 +635,12 @@
    "date": "2026-12-18T21:36:22+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-   "desc": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-18T20:11:56+00:00"
-  },
-  {
    "source": "Aikido",
    "title": "Security by deception is back. Was it ever gone?",
    "link": "https://www.aikido.dev/blog/deception-technology-history-honeypots",
    "desc": "Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers. Category: News",
    "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b257e2a84cb1185ebaeb9e5_moth%20deception.jpg",
    "date": "2026-12-18T18:42:00+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "desc": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-18T18:38:26+00:00",
-   "iocs": "iocs/d7cddb018c40.txt",
-   "ioc_count": 2
   },
   {
    "source": "Unit 42",
@@ -637,14 +651,6 @@
    "date": "2026-12-18T15:00:21+00:00",
    "iocs": "iocs/9b0476340146.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "desc": "If your team can't report time to ownership, you need to build that metric.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltccae1f4c0bc1f07b/6b243519400993209595ae8a/key_-_vijaya_5712_-_Getty-154366584.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-18T15:00:00+00:00"
   },
   {
    "source": "Socket",
@@ -943,14 +949,6 @@
    "date": "2026-12-10T10:00:00+00:00",
    "iocs": "iocs/8e9c53b469fa.txt",
    "ioc_count": 22
-  },
-  {
-   "source": "Socket",
-   "title": "Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs",
-   "link": "https://socket.dev/blog/sorona-bug-bounty?utm_medium=feed",
-   "desc": "OpenJS and Eclipse are warning against Sorona, an unauthorized bug bounty platform facing allegations of collecting vulnerability reports without payment.",
-   "image": "",
-   "date": "2026-12-10T05:27:31+00:00"
   },
   {
    "source": "Cisco Talos",
