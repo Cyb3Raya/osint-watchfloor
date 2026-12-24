@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:30:58.839662+00:00",
+ "generated": "2026-12-24T15:06:35.661964+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,146 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "desc": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+   "image": "",
+   "date": "2026-12-24T15:00:00+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+   "desc": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-24T14:30:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "desc": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+   "date": "2026-12-24T14:09:37+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "desc": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
+   "date": "2026-12-24T14:06:20+00:00",
+   "iocs": "iocs/08ed2dd594a4.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "desc": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "image": "",
+   "date": "2026-12-24T14:00:43+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "desc": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-24T14:00:33+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "desc": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "image": "",
+   "date": "2026-12-24T13:02:50+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "desc": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-24T12:34:14+00:00",
+   "iocs": "iocs/06498c5f4318.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "desc": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-24T12:25:47+00:00",
+   "iocs": "iocs/8b3267b39a54.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "desc": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on Se",
+   "image": "",
+   "date": "2026-12-24T12:19:04+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "desc": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "image": "",
+   "date": "2026-12-24T10:50:25+00:00",
+   "iocs": "iocs/149133e2d413.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "desc": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "image": "",
+   "date": "2026-12-24T09:49:51+00:00",
+   "iocs": "iocs/1b7ae7f77963.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "RF The Record",
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "desc": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w",
+   "image": "",
+   "date": "2026-12-24T09:30:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "desc": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+   "date": "2026-12-24T09:24:19+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "desc": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+   "date": "2026-12-24T09:24:16+00:00",
+   "iocs": "iocs/ce0a01345b9e.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "desc": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on",
+   "image": "",
+   "date": "2026-12-24T08:59:53+00:00"
   },
   {
    "source": "The Hacker News",
@@ -49,6 +189,14 @@
    "desc": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42.",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Opinion_Category_1505x922-1.jpg",
    "date": "2026-12-23T23:00:36+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "desc": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=720&quality=80&disable=upscale",
+   "date": "2026-12-23T22:51:14+00:00"
   },
   {
    "source": "RF The Record",
@@ -189,14 +337,6 @@
    "ioc_count": 11
   },
   {
-   "source": "RF The Record",
-   "title": "Suspected scam compound boss extradited to US from Japan",
-   "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-   "desc": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
-   "image": "",
-   "date": "2026-12-23T15:20:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
    "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
@@ -205,14 +345,6 @@
    "date": "2026-12-23T15:00:10+00:00",
    "iocs": "iocs/4458228db716.txt",
    "ioc_count": 7
-  },
-  {
-   "source": "RF The Record",
-   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-   "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-   "desc": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
-   "image": "",
-   "date": "2026-12-23T14:33:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -275,32 +407,12 @@
    "date": "2026-12-23T11:43:04+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "desc": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg",
-   "date": "2026-12-23T11:41:17+00:00",
-   "iocs": "iocs/54049e9b12ca.txt",
-   "ioc_count": 16
-  },
-  {
    "source": "BleepingComputer",
    "title": "Financial services giant Voya discloses data breach affecting advisors",
    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
    "desc": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
    "image": "",
    "date": "2026-12-23T10:40:05+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
-   "date": "2026-12-23T10:00:46+00:00",
-   "iocs": "iocs/06bbdc7dd299.txt",
-   "ioc_count": 3
   },
   {
    "source": "BleepingComputer",
@@ -353,22 +465,6 @@
    "desc": "Wireshark has a new feature: process metadata capture.&#xd;",
    "image": "",
    "date": "2026-12-23T08:24:03+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "desc": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
-   "date": "2026-12-23T08:21:46+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "desc": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
-   "date": "2026-12-23T08:06:55+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -455,70 +551,6 @@
    "desc": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-22T19:22:06+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "desc": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-   "image": "",
-   "date": "2026-12-22T18:50:58+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-   "desc": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWee",
-   "image": "",
-   "date": "2026-12-22T16:33:51+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "desc": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
-   "image": "",
-   "date": "2026-12-22T16:32:08+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "desc": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-   "image": "",
-   "date": "2026-12-22T15:36:47+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Game Over: Continue?",
-   "link": "https://www.securityweek.com/game-over-continue/",
-   "desc": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-22T14:30:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-   "desc": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared",
-   "image": "",
-   "date": "2026-12-22T13:47:29+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-   "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-   "desc": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors,",
-   "image": "",
-   "date": "2026-12-22T13:33:46+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "desc": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-   "image": "",
-   "date": "2026-12-22T12:17:34+00:00"
   },
   {
    "source": "Aikido",
@@ -633,36 +665,12 @@
    "date": "2026-12-21T11:30:35+00:00"
   },
   {
-   "source": "Dark Reading",
-   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-   "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-   "desc": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-   "image": "",
-   "date": "2026-12-21T11:14:11+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-   "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-   "desc": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-   "image": "",
-   "date": "2026-12-21T11:05:15+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
    "link": "https://isc.sans.edu/diary/rss/33642",
    "desc": "",
    "image": "",
    "date": "2026-12-21T02:05:17+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-18T21:36:22+00:00"
   },
   {
    "source": "Aikido",
