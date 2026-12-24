@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:46:52.336815+00:00",
+ "generated": "2026-12-24T01:14:46.618655+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,40 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "2026 Wrapped: Unit 42 Insights Edition",
+   "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+   "desc": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Opinion_Category_1505x922-1.jpg",
+   "date": "2026-12-23T23:00:36+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "desc": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "image": "",
+   "date": "2026-12-23T21:25:00+00:00"
+  },
+  {
+   "source": "Socket",
+   "title": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
+   "link": "https://socket.dev/blog/pyxcp-compromise?utm_medium=feed",
+   "desc": "Compromised GitHub repositories were used to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader.",
+   "image": "",
+   "date": "2026-12-23T21:14:55+00:00",
+   "iocs": "iocs/df6c13598c72.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "desc": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "image": "",
+   "date": "2026-12-23T20:56:29+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -385,14 +419,6 @@
    "date": "2026-12-22T19:22:06+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-   "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-   "desc": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, a",
-   "image": "",
-   "date": "2026-12-22T18:51:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
    "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
@@ -481,14 +507,6 @@
    "desc": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
    "image": "",
    "date": "2026-12-22T12:17:34+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "desc": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-   "image": "",
-   "date": "2026-12-22T11:11:31+00:00"
   },
   {
    "source": "Aikido",
@@ -933,14 +951,6 @@
    "ioc_count": 7
   },
   {
-   "source": "Socket",
-   "title": "Changelog Podcast: Ahmad Nassri on Securing Software in the Age of AI Agents",
-   "link": "https://socket.dev/blog/changelog-ai-agents?utm_medium=feed",
-   "desc": "Socket CTO Ahmad Nassri joins The Changelog to discuss AI-driven development, package registry security, and the evolution of software supply chain attacks.",
-   "image": "",
-   "date": "2026-12-10T18:02:04+00:00"
-  },
-  {
    "source": "Google GTIG",
    "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
    "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
@@ -1111,16 +1121,6 @@
    "desc": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
    "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/11/on_the_radar-1.jpg",
    "date": "2026-12-01T11:00:00+00:00"
-  },
-  {
-   "source": "Unit 42",
-   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-   "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-   "desc": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on ",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/08_Cybercrime_Category_1920x900-1.jpg",
-   "date": "2026-11-30T22:00:04+00:00",
-   "iocs": "iocs/1b4505000a6f.txt",
-   "ioc_count": 28
   },
   {
    "source": "Cisco Talos",
