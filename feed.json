@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T07:45:11.560236+00:00",
+ "generated": "2026-12-25T15:32:46.068835+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,52 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "desc": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "image": "",
+   "date": "2026-12-25T15:21:32+00:00",
+   "iocs": "iocs/e20a35b45bf7.txt",
+   "ioc_count": 2
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "desc": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polis",
+   "image": "",
+   "date": "2026-12-25T12:33:46+00:00",
+   "iocs": "iocs/e7d252bd939d.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SANS ISC",
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "link": "https://isc.sans.edu/diary/rss/33654",
+   "desc": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+   "image": "",
+   "date": "2026-12-25T10:15:10+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+   "date": "2026-12-25T10:01:01+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "desc": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+   "date": "2026-12-25T09:15:38+00:00",
+   "iocs": "iocs/b53c2986a4bf.txt",
+   "ioc_count": 3
   },
   {
    "source": "The Hacker News",
@@ -41,6 +87,14 @@
    "date": "2026-12-25T05:46:28+00:00",
    "iocs": "iocs/b9ca2ca4fb5a.txt",
    "ioc_count": 2
+  },
+  {
+   "source": "Aikido",
+   "title": "Best deception technology vendors in 2027: 11 honeypot and decoy tools compared",
+   "link": "https://www.aikido.dev/blog/deception-technology-vendors",
+   "desc": "Deception technology vendors place decoys in networks, identity, cloud or the app itself. We compare 11 honeypot and decoy tools for AI attackers. Category: DevSec Tools & Comparisons",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b2d431852695482a8d9a96c_honeypot1_Feature.jpg",
+   "date": "2026-12-25T02:00:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -373,26 +427,6 @@
    "ioc_count": 1
   },
   {
-   "source": "The Hacker News",
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "desc": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
-   "date": "2026-12-23T15:43:25+00:00",
-   "iocs": "iocs/4664bbacdfcd.txt",
-   "ioc_count": 5
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "desc": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
-   "date": "2026-12-23T15:29:06+00:00",
-   "iocs": "iocs/793a4f6dfdb4.txt",
-   "ioc_count": 11
-  },
-  {
    "source": "BleepingComputer",
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
    "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
@@ -487,16 +521,6 @@
    "date": "2026-12-23T08:24:03+00:00"
   },
   {
-   "source": "SecurityWeek",
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "desc": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on S",
-   "image": "",
-   "date": "2026-12-23T06:47:22+00:00",
-   "iocs": "iocs/354ea8b7c838.txt",
-   "ioc_count": 3
-  },
-  {
    "source": "Socket",
    "title": "New Study: Frontier AI Agents Exploit Open Source Vulnerabilities to Complete Routine Tasks, Rarely Disclosing It",
    "link": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities?utm_medium=feed",
@@ -521,14 +545,6 @@
    "date": "2026-12-22T23:00:48+00:00",
    "iocs": "iocs/a4f27b69839e.txt",
    "ioc_count": 3
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "desc": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-   "image": "",
-   "date": "2026-12-22T22:32:06+00:00"
   },
   {
    "source": "Dark Reading",
@@ -795,14 +811,6 @@
    "ioc_count": 15
   },
   {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33634",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-17T02:55:12+00:00"
-  },
-  {
    "source": "Unit 42",
    "title": "The Future of OAuth Threats",
    "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
@@ -991,14 +999,6 @@
    "desc": "Coding agents open pull requests faster than people can review them. Here are the eight checks every PR needs and why each must be precise enough to block. Category: News",
    "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b19edb3b678bfb7048eca32_8_checks_request_Feature.png",
    "date": "2026-12-10T00:01:00+00:00"
-  },
-  {
-   "source": "Aikido",
-   "title": "Top Cobalt alternatives for pentesting (PTaaS) in 2026",
-   "link": "https://www.aikido.dev/blog/top-cobalt-alternatives-penetration-testing",
-   "desc": "Compare the top Cobalt alternatives for penetration testing as a service (PTaaS), from on-demand AI pentests to continuous penetration testing on every deploy. Category: DevSec Tools & Comparisons",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6abeab47646285748e45cd47_Feature_%5Bgeneric-seo-title%5D_16x9.jpg",
-   "date": "2026-12-09T22:53:00+00:00"
   },
   {
    "source": "Unit 42",
