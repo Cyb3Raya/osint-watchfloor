@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:25:35.463468+00:00",
+ "generated": "2026-12-27T16:37:15.939972+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,22 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "desc": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "image": "",
+   "date": "2026-12-27T15:37:46+00:00"
+  },
+  {
+   "source": "SANS ISC",
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "link": "https://isc.sans.edu/diary/rss/33656",
+   "desc": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+   "image": "",
+   "date": "2026-12-27T09:37:43+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -463,14 +479,6 @@
    "ioc_count": 7
   },
   {
-   "source": "BleepingComputer",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "desc": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-   "image": "",
-   "date": "2026-12-23T13:54:39+00:00"
-  },
-  {
    "source": "SecurityWeek",
    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
    "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
@@ -801,16 +809,6 @@
    "date": "2026-12-17T14:00:00+00:00",
    "iocs": "iocs/4c48b6a6ddbb.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "SANS ISC",
-   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33596",
-   "desc": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-   "image": "",
-   "date": "2026-12-17T11:41:08+00:00",
-   "iocs": "iocs/7e57918fe9d9.txt",
-   "ioc_count": 15
   },
   {
    "source": "Unit 42",
