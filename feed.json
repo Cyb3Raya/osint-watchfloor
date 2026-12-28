@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T07:52:15.709638+00:00",
+ "generated": "2026-12-28T18:45:01.276170+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,174 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "desc": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+   "image": "",
+   "date": "2026-12-28T17:15:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "desc": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the c",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png",
+   "date": "2026-12-28T17:00:39+00:00",
+   "iocs": "iocs/38d99e058ae2.txt",
+   "ioc_count": 93
+  },
+  {
+   "source": "RF The Record",
+   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+   "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+   "desc": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+   "image": "",
+   "date": "2026-12-28T16:45:00+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "desc": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal creden",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+   "date": "2026-12-28T16:27:40+00:00",
+   "iocs": "iocs/25cd586db4c2.txt",
+   "ioc_count": 7
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "desc": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took pl",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg",
+   "date": "2026-12-28T16:09:24+00:00",
+   "iocs": "iocs/4f0ea43b164b.txt",
+   "ioc_count": 3
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "desc": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg",
+   "date": "2026-12-28T16:04:50+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "desc": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves b",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg",
+   "date": "2026-12-28T15:47:05+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "desc": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "image": "",
+   "date": "2026-12-28T15:45:22+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "desc": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "image": "",
+   "date": "2026-12-28T15:23:54+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "Abuse With RMMs: The Needle in a Haystack",
+   "link": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "desc": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on U",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/05_Malware_Category_1920x900-3.jpg",
+   "date": "2026-12-28T15:00:14+00:00",
+   "iocs": "iocs/d3fdbe319e35.txt",
+   "ioc_count": 48
+  },
+  {
+   "source": "RF The Record",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "desc": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claime",
+   "image": "",
+   "date": "2026-12-28T14:45:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "desc": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "image": "",
+   "date": "2026-12-28T14:39:18+00:00"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "desc": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltad4f803119696e03/6b2c3c71488430095ca11e6f/crystalball-powerof-forever-GettyImages-1362755444.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-28T14:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "desc": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+   "image": "",
+   "date": "2026-12-28T13:28:56+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+   "link": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "desc": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and a",
+   "image": "",
+   "date": "2026-12-28T13:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "desc": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "image": "",
+   "date": "2026-12-28T12:23:41+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "desc": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on Sec",
+   "image": "",
+   "date": "2026-12-28T12:15:22+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "desc": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared fir",
+   "image": "",
+   "date": "2026-12-28T09:57:23+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "desc": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appear",
+   "image": "",
+   "date": "2026-12-28T09:04:53+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "desc": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appear",
+   "image": "",
+   "date": "2026-12-28T07:50:08+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -169,16 +337,6 @@
    "date": "2026-12-25T17:19:21+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "desc": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
-   "date": "2026-12-25T15:53:47+00:00",
-   "iocs": "iocs/6db379bbc81e.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "BleepingComputer",
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -205,44 +363,6 @@
    "desc": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
    "image": "",
    "date": "2026-12-25T10:15:10+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
-   "date": "2026-12-25T10:01:01+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "desc": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
-   "date": "2026-12-25T09:15:38+00:00",
-   "iocs": "iocs/b53c2986a4bf.txt",
-   "ioc_count": 3
-  },
-  {
-   "source": "The Hacker News",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "desc": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. A",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
-   "date": "2026-12-25T06:53:34+00:00",
-   "iocs": "iocs/959925edd58a.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "desc": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
-   "date": "2026-12-25T06:09:38+00:00",
-   "iocs": "iocs/7817774d5d0a.txt",
-   "ioc_count": 1
   },
   {
    "source": "Aikido",
@@ -339,42 +459,6 @@
    "ioc_count": 1
   },
   {
-   "source": "BleepingComputer",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "desc": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "image": "",
-   "date": "2026-12-24T09:49:51+00:00",
-   "iocs": "iocs/1b7ae7f77963.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "RF The Record",
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "desc": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w",
-   "image": "",
-   "date": "2026-12-24T09:30:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "desc": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on",
-   "image": "",
-   "date": "2026-12-24T08:59:53+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "desc": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared",
-   "image": "",
-   "date": "2026-12-24T06:29:15+00:00",
-   "iocs": "iocs/6bdec2ca5645.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Unit 42",
    "title": "2026 Wrapped: Unit 42 Insights Edition",
    "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
@@ -391,14 +475,6 @@
    "date": "2026-12-23T22:51:14+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-   "desc": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-   "image": "",
-   "date": "2026-12-23T21:25:00+00:00"
-  },
-  {
    "source": "Socket",
    "title": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
    "link": "https://socket.dev/blog/pyxcp-compromise?utm_medium=feed",
@@ -409,22 +485,6 @@
    "ioc_count": 4
   },
   {
-   "source": "BleepingComputer",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "desc": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-   "image": "",
-   "date": "2026-12-23T20:56:29+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "desc": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-   "image": "",
-   "date": "2026-12-23T20:19:22+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
@@ -433,28 +493,12 @@
    "date": "2026-12-23T20:00:16+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "desc": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-   "image": "",
-   "date": "2026-12-23T20:00:00+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "Healthcare Gets New AI-Focused Playbooks",
    "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
    "desc": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6b501fd239cea948/6a7205c2f2df87f4451c6c0b/Playbook(1800)_Ivelin_Radkov_Alamy.png?width=720&quality=80&disable=upscale",
    "date": "2026-12-23T18:49:38+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "desc": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-   "image": "",
-   "date": "2026-12-23T18:33:14+00:00"
   },
   {
    "source": "Socket",
@@ -467,14 +511,6 @@
    "ioc_count": 71
   },
   {
-   "source": "BleepingComputer",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "desc": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-   "image": "",
-   "date": "2026-12-23T17:40:49+00:00"
-  },
-  {
    "source": "Dark Reading",
    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
    "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
@@ -483,30 +519,6 @@
    "date": "2026-12-23T17:05:31+00:00",
    "iocs": "iocs/f23dc8a2ef45.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "RF The Record",
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "desc": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-   "image": "",
-   "date": "2026-12-23T16:30:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "desc": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared ",
-   "image": "",
-   "date": "2026-12-23T13:49:52+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "desc": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-23T11:49:58+00:00"
   },
   {
    "source": "Aikido",
@@ -671,14 +683,6 @@
    "desc": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1db328306159ad8d/6b1b1bb1a1c916cced0cd3f8/access_Andrey_Popov_shutterstok.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-21T15:27:39+00:00"
-  },
-  {
-   "source": "Dark Reading",
-   "title": "America's Cybersecurity Wake-Up Call",
-   "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-   "desc": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-21T14:00:24+00:00"
   },
   {
    "source": "SANS ISC",
@@ -1105,16 +1109,6 @@
    "date": "2026-12-01T23:00:43+00:00",
    "iocs": "iocs/01eee74796be.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "Unit 42",
-   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-   "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-   "desc": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attack",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/03_Interview_Category_1505x922-1.jpg",
-   "date": "2026-12-01T21:45:59+00:00",
-   "iocs": "iocs/294816c65a76.txt",
-   "ioc_count": 3
   },
   {
    "source": "IC3 PSA",
