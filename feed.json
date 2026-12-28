@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:55:39.501157+00:00",
+ "generated": "2026-12-28T07:52:15.709638+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,68 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "desc": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-28T07:27:09+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "desc": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+   "date": "2026-12-28T05:46:55+00:00",
+   "iocs": "iocs/fe5e5d7699d5.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "desc": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared firs",
+   "image": "",
+   "date": "2026-12-28T05:41:08+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "desc": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+   "date": "2026-12-28T04:34:56+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "desc": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
+   "date": "2026-12-28T04:16:20+00:00",
+   "iocs": "iocs/7554ecbe47e3.txt",
+   "ioc_count": 4
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "desc": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+   "date": "2026-12-28T03:49:24+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "desc": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict model",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+   "date": "2026-12-28T03:04:29+00:00",
+   "iocs": "iocs/a7016433e97b.txt",
+   "ioc_count": 6
   },
   {
    "source": "BleepingComputer",
@@ -183,16 +245,6 @@
    "ioc_count": 1
   },
   {
-   "source": "The Hacker News",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
-   "date": "2026-12-25T05:46:28+00:00",
-   "iocs": "iocs/b9ca2ca4fb5a.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "Aikido",
    "title": "Best deception technology vendors in 2027: 11 honeypot and decoy tools compared",
    "link": "https://www.aikido.dev/blog/deception-technology-vendors",
@@ -209,16 +261,6 @@
    "date": "2026-12-24T20:35:45+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "desc": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (A",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
-   "date": "2026-12-24T16:02:30+00:00",
-   "iocs": "iocs/d99f24c7d7d1.txt",
-   "ioc_count": 2
-  },
-  {
    "source": "RF The Record",
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -233,24 +275,6 @@
    "desc": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-24T14:30:00+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "desc": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
-   "date": "2026-12-24T14:09:37+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "desc": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
-   "date": "2026-12-24T14:06:20+00:00",
-   "iocs": "iocs/08ed2dd594a4.txt",
-   "ioc_count": 3
   },
   {
    "source": "BleepingComputer",
@@ -331,14 +355,6 @@
    "desc": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w",
    "image": "",
    "date": "2026-12-24T09:30:00+00:00"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "desc": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, ",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
-   "date": "2026-12-24T09:24:19+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -499,24 +515,6 @@
    "desc": "ARTEX AI attacks don't need new flaws, just old ones found faster. How to find gaps first, limit stolen keys, block attacks in-app and set traps, plus the FBI's advice. Category: News",
    "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b2b94b23f0c79786cb19ace_Title_Feature.jpg",
    "date": "2026-12-23T09:30:00+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "desc": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on Securit",
-   "image": "",
-   "date": "2026-12-23T09:22:29+00:00",
-   "iocs": "iocs/4e0e490dcdf3.txt",
-   "ioc_count": 3
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "desc": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWee",
-   "image": "",
-   "date": "2026-12-23T09:15:10+00:00"
   },
   {
    "source": "SANS ISC",
