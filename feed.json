@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:47:07.058900+00:00",
+ "generated": "2026-12-29T23:15:03.481649+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,50 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "desc": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "image": "",
+   "date": "2026-12-29T21:19:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "desc": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "image": "",
+   "date": "2026-12-29T20:36:45+00:00",
+   "iocs": "iocs/4366badecf79.txt",
+   "ioc_count": 7
+  },
+  {
+   "source": "RF The Record",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "link": "https://therecord.media/playstation-privacy-policy-ai",
+   "desc": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+   "image": "",
+   "date": "2026-12-29T19:45:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "desc": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "image": "",
+   "date": "2026-12-29T19:17:32+00:00",
+   "iocs": "iocs/eaf74871c5d0.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "desc": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+   "image": "",
+   "date": "2026-12-29T17:58:28+00:00"
   },
   {
    "source": "RF The Record",
@@ -113,14 +157,6 @@
    "ioc_count": 1
   },
   {
-   "source": "RF The Record",
-   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-   "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-   "desc": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned",
-   "image": "",
-   "date": "2026-12-29T13:27:00+00:00"
-  },
-  {
    "source": "SecurityWeek",
    "title": "CISO Conversations: James Blake, CISO of CISOs",
    "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
@@ -135,14 +171,6 @@
    "desc": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on Security",
    "image": "",
    "date": "2026-12-29T13:00:19+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
-   "link": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
-   "desc": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
-   "image": "",
-   "date": "2026-12-29T13:00:00+00:00"
   },
   {
    "source": "The Hacker News",
@@ -415,22 +443,6 @@
    "date": "2026-12-28T14:00:00+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-   "desc": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-   "image": "",
-   "date": "2026-12-28T13:28:56+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "desc": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-   "image": "",
-   "date": "2026-12-28T12:23:41+00:00"
-  },
-  {
    "source": "SecurityWeek",
    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
    "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
@@ -453,14 +465,6 @@
    "desc": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appear",
    "image": "",
    "date": "2026-12-28T09:04:53+00:00"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-   "desc": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appear",
-   "image": "",
-   "date": "2026-12-28T07:50:08+00:00"
   },
   {
    "source": "SANS ISC",
