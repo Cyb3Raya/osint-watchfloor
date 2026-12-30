@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:15:21.382019+00:00",
+ "generated": "2026-12-30T18:32:59.348379+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,124 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "desc": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared fir",
+   "image": "",
+   "date": "2026-12-30T17:34:33+00:00",
+   "iocs": "iocs/838d661789b7.txt",
+   "ioc_count": 8
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "desc": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "image": "",
+   "date": "2026-12-30T16:31:42+00:00",
+   "iocs": "iocs/629a24309f39.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "SANS ISC",
+   "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+   "link": "https://isc.sans.edu/diary/rss/33662",
+   "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J&#x21;&#xd;",
+   "image": "",
+   "date": "2026-12-30T15:45:03+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "desc": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "image": "",
+   "date": "2026-12-30T15:26:18+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "desc": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+   "date": "2026-12-30T15:18:58+00:00",
+   "iocs": "iocs/730228ec4da3.txt",
+   "ioc_count": 8
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "desc": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+   "date": "2026-12-30T15:07:26+00:00",
+   "iocs": "iocs/ba716f0bd7e7.txt",
+   "ioc_count": 7
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "desc": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17358b24801338e1/6b256f308552d0afff29ee2c/africa-and-latin-america-blue-graphic-imageBROKER-shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "date": "2026-12-30T14:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "desc": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "image": "",
+   "date": "2026-12-30T13:58:29+00:00",
+   "iocs": "iocs/051b920a557d.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "RF The Record",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "link": "https://therecord.media/slovakia-cyberattack-government-office",
+   "desc": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "image": "",
+   "date": "2026-12-30T13:15:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "desc": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "image": "",
+   "date": "2026-12-30T13:10:18+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "desc": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "image": "",
+   "date": "2026-12-30T13:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "desc": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "image": "",
+   "date": "2026-12-30T12:51:52+00:00",
+   "iocs": "iocs/3adb4cae8fc3.txt",
+   "ioc_count": 1
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "desc": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat ",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+   "date": "2026-12-30T11:42:48+00:00",
+   "iocs": "iocs/ffd98c4b9480.txt",
+   "ioc_count": 1
   },
   {
    "source": "BleepingComputer",
@@ -195,14 +313,6 @@
    "ioc_count": 1
   },
   {
-   "source": "RF The Record",
-   "title": "Testing environment for two AI models penetrated by attacker, Google says",
-   "link": "https://therecord.media/google-gemini-cyberattack-ai",
-   "desc": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
-   "image": "",
-   "date": "2026-12-29T15:45:00+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
    "link": "https://isc.sans.edu/diary/rss/33660",
@@ -241,16 +351,6 @@
    "desc": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbd237808971a2f10/6b2b05e0f60ce69d01b6615e/lifesaver_dominoes_Pla2na_getty.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-29T14:00:00+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Citrix says breach exposed customers’ device management credentials",
-   "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
-   "desc": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
-   "image": "",
-   "date": "2026-12-29T13:30:00+00:00",
-   "iocs": "iocs/a867c9b175e6.txt",
-   "ioc_count": 1
   },
   {
    "source": "SecurityWeek",
@@ -361,26 +461,6 @@
    "ioc_count": 4
   },
   {
-   "source": "SecurityWeek",
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-   "desc": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek.",
-   "image": "",
-   "date": "2026-12-29T08:42:00+00:00",
-   "iocs": "iocs/5157e059c190.txt",
-   "ioc_count": 7
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "desc": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-   "image": "",
-   "date": "2026-12-29T08:14:58+00:00",
-   "iocs": "iocs/e19ccfcf9c60.txt",
-   "ioc_count": 1
-  },
-  {
    "source": "The Hacker News",
    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -399,68 +479,6 @@
    "date": "2026-12-29T04:18:04+00:00",
    "iocs": "iocs/456897b9712a.txt",
    "ioc_count": 4
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "desc": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that sig",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
-   "date": "2026-12-29T04:07:44+00:00",
-   "iocs": "iocs/3bc5bd7cdf77.txt",
-   "ioc_count": 2
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "desc": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, bu",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
-   "date": "2026-12-29T03:48:40+00:00",
-   "iocs": "iocs/25292a9e203e.txt",
-   "ioc_count": 1
-  },
-  {
-   "source": "The Hacker News",
-   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-   "desc": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versio",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
-   "date": "2026-12-29T03:36:54+00:00",
-   "iocs": "iocs/2eedbe0bb410.txt",
-   "ioc_count": 10
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "desc": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-   "image": "",
-   "date": "2026-12-28T22:51:08+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "desc": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-   "image": "",
-   "date": "2026-12-28T21:37:41+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "desc": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-   "image": "",
-   "date": "2026-12-28T19:59:35+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "desc": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-   "image": "",
-   "date": "2026-12-28T15:45:22+00:00"
   },
   {
    "source": "Unit 42",
@@ -659,14 +677,6 @@
    "ioc_count": 4
   },
   {
-   "source": "Dark Reading",
-   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-   "desc": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale",
-   "date": "2026-12-22T19:22:06+00:00"
-  },
-  {
    "source": "Aikido",
    "title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
    "link": "https://www.aikido.dev/blog/pymilvus-compromised",
@@ -729,14 +739,6 @@
    "date": "2026-12-21T12:07:47+00:00",
    "iocs": "iocs/7d78099d88e3.txt",
    "ioc_count": 2
-  },
-  {
-   "source": "SANS ISC",
-   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-   "link": "https://isc.sans.edu/diary/rss/33642",
-   "desc": "",
-   "image": "",
-   "date": "2026-12-21T02:05:17+00:00"
   },
   {
    "source": "Aikido",
