@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:32:59.348379+00:00",
+ "generated": "2026-12-31T00:00:33.007376+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,62 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "desc": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log",
+   "image": "",
+   "date": "2026-12-30T22:47:28+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "desc": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+   "image": "",
+   "date": "2026-12-30T22:00:00+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+   "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+   "desc": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appear",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Interview_Category_1505x922-2.jpg",
+   "date": "2026-12-30T21:00:43+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "desc": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+   "image": "",
+   "date": "2026-12-30T20:52:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "desc": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "image": "",
+   "date": "2026-12-30T19:55:00+00:00"
+  },
+  {
+   "source": "Aikido",
+   "title": "CISOs need to be technical and business-savvy. So why does this debate keep coming back?",
+   "link": "https://www.aikido.dev/blog/technical-ciso-debate",
+   "desc": "Should a CISO be technical or business-savvy? What \"technical\" should actually mean for the role, and why the right balance depends on the company. Category: News",
+   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b355e8dc4c773e47ae1f0b4_CISOs-need-to-be-tech-savvy_Feature.jpg",
+   "date": "2026-12-30T19:50:00+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "desc": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting t",
+   "image": "",
+   "date": "2026-12-30T18:30:00+00:00"
   },
   {
    "source": "SecurityWeek",
@@ -101,14 +157,6 @@
    "desc": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
    "image": "",
    "date": "2026-12-30T13:10:18+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "desc": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-   "image": "",
-   "date": "2026-12-30T13:00:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -227,14 +275,6 @@
    "date": "2026-12-29T23:17:21+00:00"
   },
   {
-   "source": "RF The Record",
-   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
-   "desc": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
-   "image": "",
-   "date": "2026-12-29T21:19:00+00:00"
-  },
-  {
    "source": "BleepingComputer",
    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
@@ -243,14 +283,6 @@
    "date": "2026-12-29T20:36:45+00:00",
    "iocs": "iocs/4366badecf79.txt",
    "ioc_count": 7
-  },
-  {
-   "source": "RF The Record",
-   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-   "link": "https://therecord.media/playstation-privacy-policy-ai",
-   "desc": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
-   "image": "",
-   "date": "2026-12-29T19:45:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -269,14 +301,6 @@
    "desc": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
    "image": "",
    "date": "2026-12-29T17:58:28+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-   "link": "https://therecord.media/starlink-hack-vienna-students",
-   "desc": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-   "image": "",
-   "date": "2026-12-29T16:45:00+00:00"
   },
   {
    "source": "BleepingComputer",
@@ -449,16 +473,6 @@
    "date": "2026-12-29T10:25:43+00:00",
    "iocs": "iocs/0bc774829ddb.txt",
    "ioc_count": 1
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their sys",
-   "image": "",
-   "date": "2026-12-29T09:16:32+00:00",
-   "iocs": "iocs/f1b4936fcbba.txt",
-   "ioc_count": 4
   },
   {
    "source": "The Hacker News",
@@ -1015,14 +1029,6 @@
    "ioc_count": 4
   },
   {
-   "source": "Aikido",
-   "title": "What checks your pull request must do when agents write the code",
-   "link": "https://www.aikido.dev/blog/pr-checks-for-ai-generated-code",
-   "desc": "Coding agents open pull requests faster than people can review them. Here are the eight checks every PR needs and why each must be precise enough to block. Category: News",
-   "image": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b19edb3b678bfb7048eca32_8_checks_request_Feature.png",
-   "date": "2026-12-10T00:01:00+00:00"
-  },
-  {
    "source": "Unit 42",
    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
    "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
@@ -1121,16 +1127,6 @@
    "date": "2026-12-02T15:00:42+00:00",
    "iocs": "iocs/af042f9fc227.txt",
    "ioc_count": 8
-  },
-  {
-   "source": "Unit 42",
-   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-   "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-   "desc": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared firs",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/04_Malware_Category_1920x900-8.jpg",
-   "date": "2026-12-01T23:00:43+00:00",
-   "iocs": "iocs/01eee74796be.txt",
-   "ioc_count": 1
   },
   {
    "source": "IC3 PSA",
