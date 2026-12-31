@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:43:56.563088+00:00",
+ "generated": "2026-12-31T21:14:54.968424+00:00",
  "sources_ok": 14,
  "sources_total": 14,
  "failed": [],
@@ -11,6 +11,64 @@
    "desc": "",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "desc": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "image": "",
+   "date": "2026-12-31T20:56:54+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "desc": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "image": "",
+   "date": "2026-12-31T16:14:11+00:00"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "desc": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "image": "",
+   "date": "2026-12-31T15:49:47+00:00"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "desc": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+   "date": "2026-12-31T15:17:26+00:00"
+  },
+  {
+   "source": "Unit 42",
+   "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+   "link": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+   "desc": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-6.jpg",
+   "date": "2026-12-31T15:00:31+00:00",
+   "iocs": "iocs/80a4534e9dc7.txt",
+   "ioc_count": 23
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "desc": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "image": "",
+   "date": "2026-12-31T14:45:30+00:00"
+  },
+  {
+   "source": "RF The Record",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "desc": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Ita",
+   "image": "",
+   "date": "2026-12-31T14:37:00+00:00"
   },
   {
    "source": "Dark Reading",
@@ -189,14 +247,6 @@
    "desc": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appear",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Interview_Category_1505x922-2.jpg",
    "date": "2026-12-30T21:00:43+00:00"
-  },
-  {
-   "source": "RF The Record",
-   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-   "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-   "desc": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
-   "image": "",
-   "date": "2026-12-30T20:52:00+00:00"
   },
   {
    "source": "Aikido",
@@ -433,14 +483,6 @@
    "date": "2026-12-29T17:58:28+00:00"
   },
   {
-   "source": "BleepingComputer",
-   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "desc": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-   "image": "",
-   "date": "2026-12-29T16:32:43+00:00"
-  },
-  {
    "source": "The Hacker News",
    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
@@ -449,36 +491,12 @@
    "date": "2026-12-29T16:11:48+00:00"
   },
   {
-   "source": "The Hacker News",
-   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "desc": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, th",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg",
-   "date": "2026-12-29T16:11:45+00:00"
-  },
-  {
    "source": "SANS ISC",
    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
    "link": "https://isc.sans.edu/diary/rss/33660",
    "desc": "",
    "image": "",
    "date": "2026-12-29T15:39:31+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "desc": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-   "image": "",
-   "date": "2026-12-29T15:00:16+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hidden Claude Code data collector used on less than 10% of users",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-   "desc": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-   "image": "",
-   "date": "2026-12-29T14:43:10+00:00"
   },
   {
    "source": "Dark Reading",
@@ -495,14 +513,6 @@
    "desc": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbd237808971a2f10/6b2b05e0f60ce69d01b6615e/lifesaver_dominoes_Pla2na_getty.jpg?width=720&quality=80&disable=upscale",
    "date": "2026-12-29T14:00:00+00:00"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "desc": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-   "image": "",
-   "date": "2026-12-29T12:28:42+00:00"
   },
   {
    "source": "SANS ISC",
@@ -1111,16 +1121,6 @@
    "desc": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153",
    "image": "",
    "date": "2026-12-02T15:17:48+00:00"
-  },
-  {
-   "source": "Unit 42",
-   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-   "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-   "desc": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/AdobeStock_799983387-1-1-scaled.jpg",
-   "date": "2026-12-02T15:00:42+00:00",
-   "iocs": "iocs/af042f9fc227.txt",
-   "ioc_count": 8
   },
   {
    "source": "IC3 PSA",
